@@ -7,24 +7,42 @@ export const meta = () => seo("/mentions-legales/");
 export default function MentionsLegales() {
   return (
     <PageInterieure nom="Mentions légales" titre="Mentions légales" contact={false}>
-      <h2>Éditrice et responsable de la publication</h2>
+      <h2>Éditrice du site</h2>
       <p>
-        {site.nom}, psychologue
+        {site.url && <>Le site {site.url.replace("https://", "")} est édité par :<br /></>}
+        <strong>{site.nom}</strong>, psychologue
         {site.statutJuridique && <><br />{site.statutJuridique}</>}
-        {site.siret && <><br />SIRET {site.siret}</>}
-        {site.rpps && <><br />RPPS {site.rpps}</>}
+        {site.siret && <><br />SIRET : {site.siret}</>}
+        {site.siege && <><br />Siège : {site.siege}</>}
       </p>
       <p>
-        {cabinets.map((c) => (
-          <span key={c.slug}>{adresse(c)}<br /></span>
-        ))}
-        <a href={`tel:${site.telephoneLien}`}>{site.telephone}</a>
+        Directrice de la publication : {site.nom}
         <br />
-        <a href={`mailto:${site.email}`}>{site.email}</a>
+        Téléphone : <a href={`tel:${site.telephoneLien}`}>{site.telephone}</a>
+        <br />
+        E-mail : <a href={`mailto:${site.email}`}>{site.email}</a>
       </p>
-      {site.hebergeur && (<><h2>Hébergement</h2><p>{site.hebergeur}</p></>)}
-      <h2>Informations de santé</h2>
-      <p>Les textes de ce site informent. Ils ne remplacent pas une consultation ni un avis médical.</p>
+      <p>
+        Cabinets :
+        {cabinets.map((c) => (
+          <span key={c.slug}><br />{adresse(c)}</span>
+        ))}
+      </p>
+
+      {site.hebergeur && (<><h2>Hébergement du site</h2><p>{site.hebergeur}</p></>)}
+
+      <h2>Activité et réglementation</h2>
+      <p>
+        Psychologue, titre protégé par l’article 44 de la loi n° 85-772 du 25 juillet 1985.
+        {site.rpps && <><br />Numéro RPPS : {site.rpps}</>}
+      </p>
+
+      <h2>Propriété intellectuelle</h2>
+      <p>
+        Ce site relève de la législation française et internationale sur le droit d’auteur et la propriété
+        intellectuelle. Tous les droits de reproduction sont réservés, y compris pour les photographies et les
+        illustrations. Toute reproduction, totale ou partielle, sans autorisation expresse est interdite.
+      </p>
     </PageInterieure>
   );
 }

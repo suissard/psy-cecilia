@@ -36,9 +36,12 @@ export const site = {
   email: "chefgros.cecilia@gmail.com",
   /** Photo transmise à Google (le portrait de l'accueil est cecilia-chefgros.webp) */
   portrait: "/cecilia-chefgros.jpg",
-  rpps: null as string | null,
-  siret: null as string | null,
-  statutJuridique: null as string | null,
+  rpps: "10008677246" as string | null,
+  siret: "753 641 828 00029" as string | null,
+  /** Ex. "Entrepreneur individuel (EI)" */
+  statutJuridique: "Entrepreneur individuel (EI), micro-entreprise" as string | null,
+  /** Adresse déclarée à l'INSEE, celle du SIRET */
+  siege: "30 rue Claude Bernard, 44600 Saint-Nazaire" as string | null,
   hebergeur: "GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis" as string | null,
   /** Profils officiels (annuaire santé, Doctolib, LinkedIn…) */
   profils: [] as string[],
