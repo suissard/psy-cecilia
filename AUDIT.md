@@ -7,7 +7,7 @@ Audit du fichier `index.html` d'origine, le 27 décembre 2026. « Fait » : corr
 | Constat | Conséquence | État |
 |---|---|---|
 | **Adresse de Carquefou.** « 6 rue des Arquebusiers » n'existe pas dans la Base Adresse Nationale, qui connaît « 6 avenue de l'Arquebusier ». Des annuaires y placent déjà des thérapeutes. | Patients égarés, et Google relie mal le site, la fiche et les annuaires. | Corrigé et confirmé |
-| **Photo cassée.** Elle pointe vers un lien Discord temporaire, déjà expiré (erreur 404). | Le visage de la praticienne, premier élément de confiance, n'apparaît pas. | **Photo à fournir** |
+| **Photo cassée.** Elle pointe vers un lien Discord temporaire, déjà expiré (erreur 404). | Le visage de la praticienne, premier élément de confiance, n'apparaît pas. | Fait : portrait hébergé avec le site |
 | **« Remboursé » sans précision.** L'Assurance Maladie rembourse 60 %, la complémentaire 40 %, pour 12 séances par an, sous conditions, et seulement chez une psychologue conventionnée. | Promesse trompeuse, déception après la séance. | Page dédiée faite. **Convention à confirmer** |
 | **Mentions légales « à compléter »** (SIRET, statut, hébergeur). | Obligation légale non remplie, visible du public. | **Informations à fournir** |
 | **Aucun horaire.** | Information très recherchée, et utile à Google. | **À fournir** |
@@ -37,7 +37,7 @@ Conservé, car c'était bon : le ton, l'appel direct sans plateforme, la barre �
 
 ## Confidentialité
 
-- Les cartes Google se chargeaient sans accord, ce que la politique de confidentialité ne disait pas. **Fait** : la carte s'affiche au clic.
+- Les cartes Google se chargeaient sans accord, ce que la politique de confidentialité ne disait pas. **Fait** : un aperçu hébergé avec le site s'affiche, Google Maps se charge au clic.
 - Les polices venaient des serveurs de Google. **Fait** : hébergées avec le site.
 - L'adresse Gmail reçoit des informations de santé. **Conseillé** : une adresse au nom du domaine, ou une messagerie sécurisée de santé.
 

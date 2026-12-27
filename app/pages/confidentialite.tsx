@@ -13,8 +13,8 @@ export default function Confidentialite() {
         avec le site.
       </p>
       <p>
-        Seule exception : la carte des pages « cabinet ». Elle est fournie par Google et ne se charge que si vous cliquez
-        sur « Afficher la carte ». Google reçoit alors votre adresse IP et peut déposer des cookies.
+        Seule exception : les cartes des cabinets. L’aperçu est une simple image. Google Maps ne se charge que si vous
+        cliquez sur « Activer Google Maps ». Google reçoit alors votre adresse IP et peut déposer des cookies.
       </p>
       <h2>Quand vous me contactez</h2>
       <p>

@@ -1,8 +1,8 @@
 import { Link } from "react-router";
 import { BoutonsContact, AppelContact } from "../components/Contact.tsx";
-import { PourQui, Questions } from "../components/Blocs.tsx";
+import { Adresse, Carte, PourQui, Questions } from "../components/Blocs.tsx";
 import { seo } from "../data/seo.ts";
-import { cabinets, itineraire, site } from "../data/site.ts";
+import { cabinets, fichier, itineraire } from "../data/site.ts";
 
 export const meta = () => seo("/");
 
@@ -12,7 +12,11 @@ export default function Accueil() {
       <section className="hero">
         <div className="cadre">
           <div className="hero-texte">
-            <h1>Psychologue à Saint-Nazaire et Carquefou</h1>
+            <h1>
+              <span className="nom">Cécilia Chefgros</span> <span className="fonction">Psychologue</span>{" "}
+              <span className="lieux">à Saint-Nazaire et Carquefou</span>
+            </h1>
+            <p className="pour">Adultes, enfants et adolescents</p>
             <p className="chapeau">
               Je propose des consultations individuelles ou familiales pour 
               Comprendre nos Émotions, nos Besoins et prendre Soin de nos Relations avec l’Intelligence du Cœur
@@ -22,31 +26,34 @@ export default function Accueil() {
               Séance d’1 heure à 50 €. <Link to="/tarifs-mon-soutien-psy/">Voir le remboursement Mon soutien psy</Link>
             </p>
           </div>
-          <img className="arbre" src="/arbre.svg" alt="" width="600" height="620" />
+          <div className="arbre">
+            <img src={fichier("arbre.svg")} alt="" width="650" height="665" />
+            <img
+              className="portrait"
+              src={fichier("cecilia-chefgros.webp")}
+              alt="Cécilia Chefgros, psychologue"
+              width="640"
+              height="640"
+              fetchPriority="high"
+            />
+            <img src={fichier("feuillage.svg")} alt="" width="650" height="665" />
+          </div>
         </div>
       </section>
 
       <section className="sol" aria-label="Les deux cabinets">
         <div className="cadre">
           {cabinets.map((c) => (
-            <div key={c.slug} 
-            >
-              <h2>{c.principal ? `Cabinet, ${c.ville}` : `Cabinet de ${c.ville}`}</h2>
-              <p>
-                {c.lieu && (
-                  <>
-                    {c.lieu}
-                    <br />
-                  </>
-                )}
-                {c.rue}, {c.codePostal} {c.ville}
-              </p>
+            <div key={c.slug}>
+              <h2>Cabinet de {c.ville}</h2>
+              <Adresse cabinet={c} />
               <p className="liens">
                 <Link to={c.path}>Voir le cabinet<span className="sr"> de {c.ville}</span></Link>
                 <a href={itineraire(c)} target="_blank" rel="noopener">
                   Itinéraire<span className="sr"> vers {c.ville}</span>
                 </a>
               </p>
+              <Carte cabinet={c} />
             </div>
           ))}
         </div>
@@ -61,10 +68,7 @@ export default function Accueil() {
       </section>
 
       <section className="section creme">
-        <div className={`cadre presentation${site.portrait ? " avec-portrait" : ""}`}>
-          {site.portrait && (
-            <img src={site.portrait} alt="Cécilia Chefgros, psychologue" width="800" height="1000" loading="lazy" />
-          )}
+        <div className="cadre presentation">
           <div>
             <h2>Qui suis-je ?</h2>
             <p>

@@ -27,15 +27,12 @@ export function AppelContact({ titre = "Prendre rendez-vous", objet }: { titre?:
     <section className="appel" id="contact">
       <div className="cadre">
         <h2>{titre}</h2>
-        <p>
-          Laissez-moi un message ou envoyez-moi un SMS en me précisant :
-          <li>votre demande
-            </li>
-          <li>le lieu de consultation (St Nazaire, Carquefou ou par téléphone).
-            </li>
-            <li>vos disponibilités horaires entre 10h et 19h.
-            </li>
-        </p>
+        <p>Laissez-moi un message ou envoyez-moi un SMS en me précisant :</p>
+        <ul className="fleurs">
+          <li>votre demande ;</li>
+          <li>le lieu de consultation (Saint-Nazaire, Carquefou ou par téléphone) ;</li>
+          <li>vos disponibilités horaires entre 10 h et 19 h.</li>
+        </ul>
         <BoutonsContact objet={objet} />
       </div>
     </section>

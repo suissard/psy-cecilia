@@ -39,7 +39,7 @@ const personneSchema = {
   address: adresseSchema(cabinets.find((c) => c.principal)!),
   telephone: site.telephoneLien,
   ...(site.url && { url: site.url }),
-  ...(site.url && site.portrait && { image: site.url + site.portrait }),
+  ...(site.url && { image: site.url + site.portrait }),
   ...(site.profils.length > 0 && { sameAs: site.profils }),
   knowsAbout: ["EMDR", "Parentalité", "Difficultés scolaires", "Sophrologie", "Art-thérapie"],
 };

@@ -25,21 +25,30 @@ export type Cabinet = {
 };
 
 export const site = {
-  /** Adresse définitive du site, sans / final, ex. "https://www.exemple.fr" */
-  url: null as string | null,
+  /**
+   * Adresse du site, sans / final. Les liens et les images en dépendent :
+   * avec un domaine, ex. "https://www.exemple.fr", il suffit de changer cette ligne.
+   */
+  url: "https://suissard.github.io/psy-cecilia" as string | null,
   nom: "Cécilia Chefgros",
   telephone: "07 70 05 26 26",
   telephoneLien: "+33770052626",
   email: "chefgros.cecilia@gmail.com",
-  /** Déposer la photo dans public/ puis indiquer "/portrait.jpg" (format 4:5, 800 × 1000 px) */
-  portrait: null as string | null,
+  /** Photo transmise à Google (le portrait de l'accueil est cecilia-chefgros.webp) */
+  portrait: "/cecilia-chefgros.jpg",
   rpps: null as string | null,
   siret: null as string | null,
   statutJuridique: null as string | null,
-  hebergeur: null as string | null,
+  hebergeur: "GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis" as string | null,
   /** Profils officiels (annuaire santé, Doctolib, LinkedIn…) */
   profils: [] as string[],
 };
+
+/** Dossier où le site est publié : "/psy-cecilia/" sur GitHub Pages, "/" avec un domaine. */
+export const base = site.url ? new URL(site.url).pathname.replace(/\/*$/, "/") : "/";
+
+/** Adresse d'un fichier de public/, ex. fichier("arbre.svg") */
+export const fichier = (nom: string) => base + nom;
 
 export const cabinets: Cabinet[] = [
   {

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router";
-import { site } from "../data/site.ts";
+import { fichier, site } from "../data/site.ts";
 import { Telephone } from "./Contact.tsx";
 
 const liens = [
@@ -34,7 +34,7 @@ export function EnTete() {
     <header className="entete">
       <div className="cadre">
         <Link to="/" className="marque">
-          <img src="/favicon.svg" alt="" width="40" height="40" />
+          <img src={fichier("favicon.svg")} alt="" width="40" height="40" />
           <span>
             <strong>{site.nom}</strong>
             <span>Psychologue</span>

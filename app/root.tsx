@@ -3,6 +3,7 @@ import fontUrl from "@fontsource-variable/atkinson-hyperlegible-next/files/atkin
 import "./styles.css";
 import type { ReactNode } from "react";
 import { Links, Meta, Outlet, Scripts, ScrollRestoration, useLocation } from "react-router";
+import { base, fichier } from "./data/site.ts";
 import { EnTete } from "./components/EnTete.tsx";
 import { PiedDePage } from "./components/PiedDePage.tsx";
 import { BarreMobile } from "./components/Contact.tsx";
@@ -16,7 +17,7 @@ export function Layout({ children }: { children: ReactNode }) {
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="theme-color" content="#e4f0f2" />
-        <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+        <link rel="icon" href={fichier("favicon.svg")} type="image/svg+xml" />
         <link rel="preload" href={fontUrl} as="font" type="font/woff2" crossOrigin="anonymous" />
         <Meta />
         <Links />
@@ -51,7 +52,7 @@ export function ErrorBoundary() {
     <main className="cadre texte section">
       <h1>Cette page ne s’affiche pas</h1>
       <p>
-        <a href="/">Revenir à l’accueil</a>, ou appelez le <a href="tel:+33770052626">07 70 05 26 26</a>.
+        <a href={base}>Revenir à l’accueil</a>, ou appelez le <a href="tel:+33770052626">07 70 05 26 26</a>.
       </p>
     </main>
   );

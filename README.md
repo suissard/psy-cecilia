@@ -13,6 +13,8 @@ npm run preview  # vérifie le résultat
 - Titres et descriptions Google : `app/data/pages.ts`
 - Textes : `app/pages/`
 
-Mise en ligne : publier le contenu de `build/client` chez n'importe quel hébergeur statique, avec `404.html` comme page d'erreur.
+Mise en ligne : chaque envoi sur `main` publie le site sur <https://suissard.github.io/psy-cecilia/> (GitHub Actions, `.github/workflows/deploy.yml`).
+
+Pour passer à un nom de domaine : l'indiquer dans Settings > Pages sur GitHub, puis changer `url` dans `app/data/site.ts`.
 
 `index.html` à la racine est l'ancien site, gardé pour référence. Il n'est pas publié.

@@ -1,6 +1,6 @@
 import { useState, type ReactNode } from "react";
 import { Link } from "react-router";
-import { adresse, itineraire, site, type Cabinet } from "../data/site.ts";
+import { adresse, fichier, itineraire, site, type Cabinet } from "../data/site.ts";
 import { AppelContact, BoutonsContact } from "./Contact.tsx";
 
 /** Gabarit commun aux pages intérieures. */
@@ -52,25 +52,42 @@ export function Questions({ liste }: { liste: Question[] }) {
   );
 }
 
-/** La carte Google (et ses cookies) ne se charge qu'à la demande du visiteur. */
-export function Carte({ cabinet }: { cabinet: Cabinet }) {
-  const [visible, setVisible] = useState(false);
-  const q = encodeURIComponent(`${cabinet.rue}, ${cabinet.codePostal} ${cabinet.ville}`);
-  if (visible)
+export function Adresse({ cabinet: c }: { cabinet: Cabinet }) {
+  return (
+    <address>
+      {c.lieu && <span>{c.lieu}</span>}
+      <span>{c.rue}</span>
+      <span>
+        {c.codePostal} {c.ville}
+      </span>
+    </address>
+  );
+}
+
+/** Aperçu local de la carte ; Google Maps (et ses cookies) ne se charge qu'au clic. */
+export function Carte({ cabinet: c }: { cabinet: Cabinet }) {
+  const [active, setActive] = useState(false);
+  const q = encodeURIComponent(`${c.rue}, ${c.codePostal} ${c.ville}`);
+  if (active)
     return (
       <iframe
         className="carte"
-        title={`Carte : ${adresse(cabinet)}`}
+        title={`Carte Google : ${adresse(c)}`}
         src={`https://maps.google.com/maps?q=${q}&z=15&output=embed`}
       />
     );
   return (
-    <div className="carte">
-      <button type="button" className="bouton" onClick={() => setVisible(true)}>
-        Afficher la carte
-      </button>
-      <p>La carte est fournie par Google, qui peut déposer des cookies.</p>
-    </div>
+    <button type="button" className="carte" onClick={() => setActive(true)}>
+      <img src={fichier(`carte-${c.slug}.webp`)} alt="" width="1000" height="500" loading="lazy" />
+      <svg viewBox="0 0 24 32" aria-hidden="true">
+        <path d="M12 0a12 12 0 0 1 12 12c0 8-12 20-12 20S0 20 0 12A12 12 0 0 1 12 0Z" />
+        <circle cx="12" cy="12" r="4.5" />
+      </svg>
+      <span className="carte-action">
+        Activer Google Maps<span className="sr"> pour le cabinet de {c.ville}</span>
+      </span>
+      <span className="carte-source">© IGN</span>
+    </button>
   );
 }
 
@@ -79,8 +96,7 @@ export function InfosCabinet({ cabinet: c }: { cabinet: Cabinet }) {
     <dl className="infos">
       <dt>Adresse</dt>
       <dd>
-        {adresse(c)}
-        <br />
+        <Adresse cabinet={c} />
         <a href={itineraire(c)} target="_blank" rel="noopener">
           Itinéraire vers le cabinet de {c.ville}
         </a>
