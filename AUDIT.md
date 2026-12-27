@@ -37,7 +37,7 @@ Conservé, car c'était bon : le ton, l'appel direct sans plateforme, la barre �
 
 ## Confidentialité
 
-- Les cartes Google se chargeaient sans accord, ce que la politique de confidentialité ne disait pas. **Fait** : un aperçu hébergé avec le site s'affiche, Google Maps se charge au clic.
+- La politique de confidentialité ne mentionnait pas les cartes Google. **Fait** : elle indique que Google reçoit l'adresse IP du visiteur. Test du 27 décembre 2026 dans un navigateur vierge : aucun cookie déposé.
 - Les polices venaient des serveurs de Google. **Fait** : hébergées avec le site.
 - L'adresse Gmail reçoit des informations de santé. **Conseillé** : une adresse au nom du domaine, ou une messagerie sécurisée de santé.
 

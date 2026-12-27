@@ -13,8 +13,9 @@ export default function Confidentialite() {
         avec le site.
       </p>
       <p>
-        Seule exception : les cartes des cabinets. L’aperçu est une simple image. Google Maps ne se charge que si vous
-        cliquez sur « Activer Google Maps ». Google reçoit alors votre adresse IP et peut déposer des cookies.
+        Seule exception : les cartes des cabinets, fournies par Google Maps. Quand elles s’affichent, Google reçoit votre
+        adresse IP et des informations techniques sur votre navigateur, selon{" "}
+        <a href="https://policies.google.com/privacy?hl=fr">ses propres règles</a>.
       </p>
       <h2>Quand vous me contactez</h2>
       <p>

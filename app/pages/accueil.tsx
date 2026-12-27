@@ -16,7 +16,17 @@ export default function Accueil() {
               <span className="nom">Cécilia Chefgros</span> <span className="fonction">Psychologue</span>{" "}
               <span className="lieux">à Saint-Nazaire et Carquefou</span>
             </h1>
-            <p className="pour">Adultes, enfants et adolescents</p>
+            <ul className="fleurs recus" aria-label="Personnes reçues">
+              <li>
+                <Link to="/psychologue-adulte/">Adultes</Link>
+              </li>
+              <li>
+                <Link to="/psychologue-enfant-adolescent/">Enfants</Link>
+              </li>
+              <li>
+                <Link to="/psychologue-enfant-adolescent/">Adolescents</Link>
+              </li>
+            </ul>
             <p className="chapeau">
               Je propose des consultations individuelles ou familiales pour 
               Comprendre nos Émotions, nos Besoins et prendre Soin de nos Relations avec l’Intelligence du Cœur
@@ -45,7 +55,7 @@ export default function Accueil() {
         <div className="cadre">
           {cabinets.map((c) => (
             <div key={c.slug}>
-              <h2>Cabinet de {c.ville}</h2>
+              <h2>{c.ville}</h2>
               <Adresse cabinet={c} />
               <p className="liens">
                 <Link to={c.path}>Voir le cabinet<span className="sr"> de {c.ville}</span></Link>

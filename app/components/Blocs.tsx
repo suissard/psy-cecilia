@@ -1,6 +1,6 @@
-import { useState, type ReactNode } from "react";
+import { type ReactNode } from "react";
 import { Link } from "react-router";
-import { adresse, fichier, itineraire, site, type Cabinet } from "../data/site.ts";
+import { adresse, itineraire, site, type Cabinet } from "../data/site.ts";
 import { AppelContact, BoutonsContact } from "./Contact.tsx";
 
 /** Gabarit commun aux pages intérieures. */
@@ -64,30 +64,17 @@ export function Adresse({ cabinet: c }: { cabinet: Cabinet }) {
   );
 }
 
-/** Aperçu local de la carte ; Google Maps (et ses cookies) ne se charge qu'au clic. */
+/** Google Maps, chargé seulement quand la carte approche de l'écran. */
 export function Carte({ cabinet: c }: { cabinet: Cabinet }) {
-  const [active, setActive] = useState(false);
   const q = encodeURIComponent(`${c.rue}, ${c.codePostal} ${c.ville}`);
-  if (active)
-    return (
-      <iframe
-        className="carte"
-        title={`Carte Google : ${adresse(c)}`}
-        src={`https://maps.google.com/maps?q=${q}&z=15&output=embed`}
-      />
-    );
   return (
-    <button type="button" className="carte" onClick={() => setActive(true)}>
-      <img src={fichier(`carte-${c.slug}.webp`)} alt="" width="1000" height="500" loading="lazy" />
-      <svg viewBox="0 0 24 32" aria-hidden="true">
-        <path d="M12 0a12 12 0 0 1 12 12c0 8-12 20-12 20S0 20 0 12A12 12 0 0 1 12 0Z" />
-        <circle cx="12" cy="12" r="4.5" />
-      </svg>
-      <span className="carte-action">
-        Activer Google Maps<span className="sr"> pour le cabinet de {c.ville}</span>
-      </span>
-      <span className="carte-source">© IGN</span>
-    </button>
+    <iframe
+      className="carte"
+      title={`Carte Google : ${adresse(c)}`}
+      src={`https://maps.google.com/maps?q=${q}&hl=fr&z=15&output=embed`}
+      loading="lazy"
+      allowFullScreen
+    />
   );
 }
 

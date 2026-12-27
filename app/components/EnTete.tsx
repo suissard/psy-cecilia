@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router";
 import { fichier, site } from "../data/site.ts";
+import { Bouton } from "./Bouton.tsx";
 import { Telephone } from "./Contact.tsx";
 
 const liens = [
@@ -40,16 +41,15 @@ export function EnTete() {
             <span>Psychologue</span>
           </span>
         </Link>
-        <button
+        <Bouton
           ref={bouton}
-          type="button"
-          className="bouton menu"
+          enveloppe="menu"
           aria-expanded={ouvert}
           aria-controls="navigation"
           onClick={() => setOuvert(!ouvert)}
         >
           {ouvert ? "Fermer" : "Menu"}
-        </button>
+        </Bouton>
         <nav id="navigation" aria-label="Navigation principale" className={ouvert ? "ouvert" : undefined}>
           {liens.map(([to, nom]) => (
             <NavLink key={to} to={to}>
@@ -57,10 +57,10 @@ export function EnTete() {
             </NavLink>
           ))}
         </nav>
-        <a className="bouton plein tel" href={`tel:${site.telephoneLien}`}>
+        <Bouton plein enveloppe="tel" href={`tel:${site.telephoneLien}`}>
           <Telephone />
           {site.telephone}
-        </a>
+        </Bouton>
       </div>
     </header>
   );

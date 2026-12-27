@@ -1,3 +1,4 @@
+import { Bouton } from "./Bouton.tsx";
 import { site } from "../data/site.ts";
 
 export function Telephone() {
@@ -11,13 +12,13 @@ export function Telephone() {
 export function BoutonsContact({ objet }: { objet?: string }) {
   return (
     <div className="boutons">
-      <a className="bouton plein" href={`tel:${site.telephoneLien}`}>
+      <Bouton plein href={`tel:${site.telephoneLien}`}>
         <Telephone />
         Appeler le {site.telephone}
-      </a>
-      <a className="bouton" href={`mailto:${site.email}${objet ? `?subject=${encodeURIComponent(objet)}` : ""}`}>
+      </Bouton>
+      <Bouton href={`mailto:${site.email}${objet ? `?subject=${encodeURIComponent(objet)}` : ""}`}>
         Écrire un e-mail
-      </a>
+      </Bouton>
     </div>
   );
 }
@@ -42,13 +43,13 @@ export function AppelContact({ titre = "Prendre rendez-vous", objet }: { titre?:
 export function BarreMobile() {
   return (
     <div className="barre-mobile">
-      <a className="bouton plein" href={`tel:${site.telephoneLien}`}>
+      <Bouton plein href={`tel:${site.telephoneLien}`}>
         <Telephone />
         Appeler
-      </a>
-      <a className="bouton" href={`mailto:${site.email}`}>
+      </Bouton>
+      <Bouton href={`mailto:${site.email}`}>
         Écrire
-      </a>
+      </Bouton>
     </div>
   );
 }
