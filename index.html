@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cécilia Chefgros — Psychologue à Saint-Nazaire et Carquefou (44)</title>
+    <meta name="description" content="Cécilia Chefgros, psychologue familiale à Saint-Nazaire et Carquefou. Accompagnement enfants, adolescents, adultes et familles. EMDR, Fleurs de Bach®, Sophrologie, Art-thérapie évolutive®. Séance 1 h : 50 € (Mon soutien psy).">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Cécilia Chefgros — Psychologue à Saint-Nazaire et Carquefou">
+    <meta property="og:description" content="Consultations pour enfants, adolescents, adultes et familles. Cabinets à Saint-Nazaire et Carquefou. Prise de rendez-vous par téléphone et e-mail.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+
+    <!-- Données structurées SEO Local (Psychologist / LocalBusiness) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Psychologist",
+        "name": "Cécilia Chefgros — Psychologue",
+        "description": "Psychologue familiale accompagnant la scolarité et la parentalité. Tout public : enfants, adolescents, adultes, parents et familles. Approches : EMDR, Fleurs de Bach®, Sophrologie, Art-thérapie évolutive®.",
+        "telephone": "+33770052626",
+        "email": "chefgros.cecilia@gmail.com",
+        "priceRange": "50 €",
+        "areaServed": [
+            { "@type": "City", "name": "Saint-Nazaire" },
+            { "@type": "City", "name": "Carquefou" }
+        ],
+        "address": [
+            {
+                "@type": "PostalAddress",
+                "streetAddress": "30 rue Claude Bernard",
+                "postalCode": "44600",
+                "addressLocality": "Saint-Nazaire",
+                "addressCountry": "FR"
+            },
+            {
+                "@type": "PostalAddress",
+                "streetAddress": "Maison médicale de la Madeleine, 6 rue des Arquebusiers",
+                "postalCode": "44470",
+                "addressLocality": "Carquefou",
+                "addressCountry": "FR"
+            }
+        ]
+    }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        serif: ['Fraunces', 'Georgia', 'serif'],
+                    },
+                    colors: {
+                        ink: '#2C221E',
+                        cream: '#FFF9F4',
+                        terracotta: {
+                            500: '#D95D39',
+                            600: '#B84727',
+                        },
+                        sage: {
+                            100: '#E7F2E9',
+                            500: '#4E7D54',
+                            700: '#355E3B',
+                            800: '#27472C',
+                        },
+                        ochre: '#E7C15A',
+                        mist: '#52A4B5',
+                        blush: '#DF6E7E',
+                    }
+                }
+            }
+        };
+    </script>
+
+    <style>
+        body {
+            background-color: #FFF9F4;
+            color: #2C221E;
+        }
+        /* Accessibilité : focus clavier net et visible */
+        :focus-visible {
+            outline: 3px solid #D95D39;
+            outline-offset: 2px;
+        }
+        /* Fonds picturaux inspirés de la peinture de la couverture */
+        .bg-painterly-soft {
+            background-color: #FFEEE4;
+            background-image:
+                radial-gradient(ellipse at 10% 15%, rgba(235, 104, 62, 0.24) 0%, transparent 48%),
+                radial-gradient(ellipse at 88% 12%, rgba(231, 193, 90, 0.22) 0%, transparent 42%),
+                radial-gradient(ellipse at 82% 85%, rgba(82, 164, 181, 0.16) 0%, transparent 44%),
+                radial-gradient(ellipse at 18% 82%, rgba(223, 110, 126, 0.20) 0%, transparent 44%);
+        }
+        .bg-painterly-coral {
+            background-color: #FDE5D8;
+            background-image:
+                radial-gradient(circle at 8% 20%, rgba(217, 93, 57, 0.22) 0%, transparent 40%),
+                radial-gradient(circle at 92% 78%, rgba(223, 110, 126, 0.22) 0%, transparent 42%),
+                radial-gradient(circle at 52% 10%, rgba(231, 193, 90, 0.18) 0%, transparent 38%);
+        }
+        .bg-painterly-garden {
+            background-color: #ECF5EE;
+            background-image:
+                radial-gradient(circle at 12% 24%, rgba(78, 125, 84, 0.16) 0%, transparent 40%),
+                radial-gradient(circle at 88% 20%, rgba(82, 164, 181, 0.16) 0%, transparent 38%),
+                radial-gradient(circle at 50% 90%, rgba(231, 193, 90, 0.16) 0%, transparent 42%);
+        }
+        .bg-painterly-bloom {
+            background-color: #FDF3DF;
+            background-image:
+                radial-gradient(circle at 15% 80%, rgba(223, 110, 126, 0.18) 0%, transparent 42%),
+                radial-gradient(circle at 85% 15%, rgba(217, 93, 57, 0.15) 0%, transparent 40%),
+                radial-gradient(circle at 50% 50%, rgba(82, 164, 181, 0.08) 0%, transparent 45%);
+        }
+        .bg-painterly-warm {
+            background-color: #FFE6D8;
+            background-image:
+                radial-gradient(circle at 10% 25%, rgba(217, 93, 57, 0.20) 0%, transparent 38%),
+                radial-gradient(circle at 90% 70%, rgba(223, 110, 126, 0.22) 0%, transparent 40%),
+                radial-gradient(circle at 50% 0%, rgba(231, 193, 90, 0.18) 0%, transparent 35%);
+        }
+        /* Accordéon FAQ */
+        details > summary {
+            list-style: none;
+        }
+        details > summary::-webkit-details-marker {
+            display: none;
+        }
+        details[open] .faq-icon {
+            transform: rotate(45deg);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased overflow-x-hidden pb-20 md:pb-0">
+    <!-- Lien d'évitement pour l'accessibilité clavier -->
+    <a href="#contenu-principal" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:px-4 focus:py-2 focus:rounded-lg focus:bg-terracotta-600 focus:text-white focus:font-semibold">
+        Aller au contenu principal
+    </a>
+
+    <!-- ========================================================= -->
+    <!-- EN-TÊTE & NAVIGATION                                      -->
+    <!-- ========================================================= -->
+    <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b border-terracotta-500/15">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
+            <!-- Marque / Logo arbre fleuri -->
+            <a href="#accueil" class="flex items-center gap-2.5 shrink-0">
+                <svg class="w-9 h-9 sm:w-10 sm:h-10 shrink-0" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <circle cx="32" cy="32" r="31" fill="#FDE5D8"/>
+                    <path d="M12 31C10 22 18 14 32 13C46 14 54 22 52 31C50 38 42 40 32 40C22 40 14 38 12 31Z" fill="#4E7D54"/>
+                    <path d="M24 52C27 48 28 42 29 34L35 34C36 42 37 48 40 52" fill="#D95D39"/>
+                    <path d="M31 50L31 35M33 50L34 36" stroke="#E7C15A" stroke-width="1.8" stroke-linecap="round"/>
+                    <path d="M30 36L20 24M32 34L32 18M34 36L45 24" stroke="#D95D39" stroke-width="2.5" stroke-linecap="round"/>
+                    <circle cx="20" cy="25" r="4" fill="#52A4B5"/>
+                    <circle cx="32" cy="19" r="3.8" fill="#E7C15A"/>
+                    <circle cx="44" cy="24" r="3.8" fill="#DF6E7E"/>
+                    <circle cx="25" cy="32" r="3.2" fill="#DF6E7E"/>
+                    <circle cx="39" cy="32" r="3.2" fill="#E7C15A"/>
+                </svg>
+                <div class="leading-tight">
+                    <span class="block font-serif font-semibold text-base sm:text-lg text-ink">Cécilia Chefgros</span>
+                    <span class="block text-[11px] sm:text-xs font-medium text-sage-700">Psychologue · Saint-Nazaire &amp; Carquefou</span>
+                </div>
+            </a>
+
+            <!-- Navigation desktop -->
+            <nav aria-label="Navigation principale" class="hidden lg:flex items-center gap-6 text-sm font-medium text-ink/85">
+                <a href="#presentation" class="hover:text-terracotta-600 transition">Présentation</a>
+                <a href="#motifs" class="hover:text-terracotta-600 transition">Pour qui</a>
+                <a href="#approches" class="hover:text-terracotta-600 transition">Approches</a>
+                <a href="#tarifs" class="hover:text-terracotta-600 transition">Tarifs</a>
+                <a href="#cabinets" class="hover:text-terracotta-600 transition">Cabinets</a>
+                <a href="#faq" class="hover:text-terracotta-600 transition">FAQ</a>
+            </nav>
+
+            <!-- Actions rapides desktop -->
+            <div class="hidden md:flex items-center gap-2.5 shrink-0">
+                <a href="mailto:chefgros.cecilia@gmail.com" class="px-4 py-2 rounded-full border border-sage-700/30 bg-white text-sage-800 text-sm font-semibold hover:bg-sage-100 transition">
+                    Écrire
+                </a>
+                <a href="tel:+33770052626" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-terracotta-500 text-white text-sm font-semibold hover:bg-terracotta-600 transition shadow-sm">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/>
+                    </svg>
+                    07 70 05 26 26
+                </a>
+            </div>
+
+            <!-- Bouton menu mobile -->
+            <button id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden p-2 rounded-xl border border-ink/15 bg-white text-ink hover:bg-terracotta-500/10 transition">
+                <span class="sr-only">Ouvrir le menu</span>
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Menu mobile déroulant -->
+        <nav id="mobile-menu" aria-label="Navigation mobile" class="hidden lg:hidden border-t border-terracotta-500/15 bg-cream px-4 py-4 space-y-2 shadow-lg">
+            <a href="#presentation" class="mobile-link block px-3 py-2.5 rounded-xl font-medium text-ink hover:bg-terracotta-500/10">Présentation</a>
+            <a href="#motifs" class="mobile-link block px-3 py-2.5 rounded-xl font-medium text-ink hover:bg-terracotta-500/10">Pour qui &amp; motifs</a>
+            <a href="#approches" class="mobile-link block px-3 py-2.5 rounded-xl font-medium text-ink hover:bg-terracotta-500/10">Approches (EMDR, Bach…)</a>
+            <a href="#deroulement" class="mobile-link block px-3 py-2.5 rounded-xl font-medium text-ink hover:bg-terracotta-500/10">Déroulement d'une séance</a>
+            <a href="#tarifs" class="mobile-link block px-3 py-2.5 rounded-xl font-medium text-ink hover:bg-terracotta-500/10">Tarifs &amp; Mon soutien psy</a>
+            <a href="#cabinets" class="mobile-link block px-3 py-2.5 rounded-xl font-medium text-ink hover:bg-terracotta-500/10">Les deux cabinets</a>
+            <a href="#faq" class="mobile-link block px-3 py-2.5 rounded-xl font-medium text-ink hover:bg-terracotta-500/10">Questions fréquentes</a>
+            <a href="#contact" class="mobile-link block px-3 py-2.5 rounded-xl font-semibold text-terracotta-600 hover:bg-terracotta-500/10">Contact &amp; rendez-vous</a>
+        </nav>
+    </header>
+
+    <main id="contenu-principal">
+        <!-- ========================================================= -->
+        <!-- 1. HERO                                                   -->
+        <!-- ========================================================= -->
+        <section id="accueil" class="relative overflow-hidden py-12 sm:py-16 lg:py-24 bg-painterly-soft">
+            <!-- Arbre peint inspiré fidèlement de la couverture -->
+            <svg class="hidden lg:block pointer-events-none select-none absolute -top-2 right-4 w-[480px] h-[480px] opacity-35 -z-0" viewBox="0 0 400 380" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <!-- Touches de pinceau -->
+                <g stroke-linecap="round" opacity="0.5">
+                    <path d="M35 88L50 62M72 58L86 38M112 44L122 24M298 48L310 28M340 82L356 60M358 148L374 126" stroke="#D95D39" stroke-width="5"/>
+                    <path d="M46 168L62 142M24 236L42 212M328 214L344 190M362 256L376 234M68 292L82 268M304 298L320 272" stroke="#DF6E7E" stroke-width="4.5"/>
+                    <path d="M90 120L104 98M268 78L282 54M346 184L358 164M58 254L70 234" stroke="#E7C15A" stroke-width="4"/>
+                </g>
+                <!-- Couronne verte feuillage -->
+                <path d="M74 192C58 158 76 112 118 86C162 60 234 56 286 84C334 110 344 156 322 192C302 224 252 226 198 224C146 222 92 226 74 192Z" fill="#4E7D54"/>
+                <path d="M92 178C86 146 114 106 160 88C206 70 264 80 296 114C318 138 314 176 292 198" fill="#5D8F5E" fill-opacity="0.72"/>
+                <!-- Tronc et racines -->
+                <path d="M126 322C154 318 172 302 176 270C180 238 174 202 162 178" stroke="#D95D39" stroke-width="18" stroke-linecap="round"/>
+                <path d="M272 322C242 318 224 302 218 270C212 238 218 202 232 178" stroke="#D95D39" stroke-width="18" stroke-linecap="round"/>
+                <path d="M180 318C184 268 186 222 196 176C206 222 210 268 216 318Z" fill="#D95D39"/>
+                <path d="M182 314C185 276 186 244 190 206M208 314C204 276 202 242 200 202" stroke="#E7C15A" stroke-width="5" stroke-linecap="round"/>
+                <path d="M196 316C196 282 197 254 198 214" stroke="#4E7D54" stroke-width="5" stroke-linecap="round"/>
+                <!-- Branches rayonnantes -->
+                <g stroke-linecap="round">
+                    <path d="M172 200L116 144M178 192L144 102M194 188L192 84M208 190L234 98M220 198L282 142" stroke="#D95D39" stroke-width="11"/>
+                    <path d="M168 196L104 166M186 188L164 114M202 188L216 108M216 196L294 162" stroke="#B84727" stroke-width="6"/>
+                    <path d="M180 194L126 126M196 186L200 94M212 192L258 118" stroke="#E7C15A" stroke-width="5"/>
+                </g>
+                <!-- Rosettes colorées -->
+                <circle cx="102" cy="176" r="14" fill="#52A4B5"/><circle cx="102" cy="176" r="8" fill="#82C5D3"/><circle cx="102" cy="176" r="3.5" fill="#D4F0F5"/>
+                <circle cx="144" cy="134" r="13" fill="#E7C15A"/><circle cx="144" cy="134" r="7.5" fill="#F2D98D"/><circle cx="144" cy="134" r="3" fill="#FFF7D6"/>
+                <circle cx="192" cy="112" r="13" fill="#52A4B5"/><circle cx="192" cy="112" r="7.5" fill="#82C5D3"/><circle cx="192" cy="112" r="3" fill="#D4F0F5"/>
+                <circle cx="256" cy="112" r="12.5" fill="#DF6E7E"/><circle cx="256" cy="112" r="7.5" fill="#EE9BA7"/><circle cx="256" cy="112" r="3" fill="#FCE0E4"/>
+                <circle cx="296" cy="158" r="13.5" fill="#52A4B5"/><circle cx="296" cy="158" r="8" fill="#82C5D3"/><circle cx="296" cy="158" r="3.5" fill="#D4F0F5"/>
+                <circle cx="136" cy="186" r="12" fill="#DF6E7E"/><circle cx="136" cy="186" r="7" fill="#EE9BA7"/>
+                <circle cx="206" cy="156" r="12.5" fill="#E7C15A"/><circle cx="206" cy="156" r="7.5" fill="#F2D98D"/>
+                <circle cx="238" cy="196" r="12" fill="#DF6E7E"/><circle cx="238" cy="196" r="7" fill="#EE9BA7"/>
+                <!-- Petit papillon rose -->
+                <g transform="translate(268 258) rotate(-12)">
+                    <ellipse cx="-14" cy="-9" rx="12" ry="8.5" fill="#DF6E7E"/>
+                    <ellipse cx="14" cy="-9" rx="12" ry="8.5" fill="#DF6E7E"/>
+                    <ellipse cx="-11" cy="8" rx="9.5" ry="7" fill="#EE9BA7"/>
+                    <ellipse cx="11" cy="8" rx="9.5" ry="7" fill="#EE9BA7"/>
+                    <rect x="-2.2" y="-14" width="4.4" height="28" rx="2.2" fill="#B84727"/>
+                </g>
+            </svg>
+
+            <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <!-- Colonne texte -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/90 border border-terracotta-500/25 text-xs sm:text-sm font-semibold text-sage-800 shadow-sm">
+                        <span class="w-2 h-2 rounded-full bg-terracotta-500" aria-hidden="true"></span>
+                        Cabinets à Saint-Nazaire et Carquefou
+                    </div>
+
+                    <h1 class="font-serif text-3xl sm:text-5xl lg:text-[3.25rem] font-semibold leading-[1.12] tracking-tight text-ink">
+                        Psychologue familiale à <span class="text-terracotta-600">Saint-Nazaire</span> et <span class="text-sage-700">Carquefou</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-ink/85 leading-relaxed max-w-2xl">
+                        Un espace d'écoute chaleureux et sans jugement pour les <strong>enfants, adolescents, adultes, parents et familles</strong>. Ensemble, nous prenons soin de vos émotions, de la scolarité et des liens qui vous unissent.
+                    </p>
+
+                    <!-- Boutons d'action principaux -->
+                    <div class="flex flex-col sm:flex-row gap-3 pt-1">
+                        <a href="tel:+33770052626" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-terracotta-500 text-white font-semibold hover:bg-terracotta-600 transition shadow-md">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/>
+                            </svg>
+                            Appeler : 07 70 05 26 26
+                        </a>
+                        <a href="mailto:chefgros.cecilia@gmail.com" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white border border-sage-700/30 text-sage-800 font-semibold hover:bg-sage-100 transition shadow-sm">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/>
+                            </svg>
+                            Écrire un e-mail
+                        </a>
+                    </div>
+
+                    <!-- Repères rapides -->
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2 max-w-xl">
+                        <div class="bg-white/90 rounded-2xl p-3.5 border border-terracotta-500/20 shadow-sm">
+                            <span class="block text-xs font-medium text-ink/60">Tarif unique (1 h)</span>
+                            <span class="block text-lg font-bold text-ink">50 €</span>
+                        </div>
+                        <div class="bg-white/90 rounded-2xl p-3.5 border border-sage-500/25 shadow-sm">
+                            <span class="block text-xs font-medium text-ink/60">Remboursement</span>
+                            <span class="block text-sm font-bold text-sage-800">Mon soutien psy</span>
+                        </div>
+                        <div class="col-span-2 sm:col-span-1 bg-white/90 rounded-2xl p-3.5 border border-mist/30 shadow-sm">
+                            <span class="block text-xs font-medium text-ink/60">Approche</span>
+                            <span class="block text-sm font-bold text-terracotta-600">EMDR &amp; outils doux</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Colonne portrait -->
+                <div class="lg:col-span-5 flex justify-center lg:justify-end">
+                    <div class="relative w-full max-w-[340px]">
+                        <div class="absolute -inset-3 rounded-[2.25rem] bg-gradient-to-br from-terracotta-500/25 via-ochre/30 to-sage-500/25 -rotate-2" aria-hidden="true"></div>
+                        <div class="relative rounded-[2rem] overflow-hidden border-4 border-white shadow-xl bg-white aspect-[4/5]">
+                            <img
+                                id="portrait-cecilia"
+                                src="https://cdn.discordapp.com/attachments/416713163657052160/1584864967532744806/rn_image_picker_lib_temp_0e01155f-c45b-4ad7-9346-28b22774c9b4.jpg?ex=6b2b9405&is=6b2a4285&hm=8accd9054982551b2a1c15e10c4c7c184334096a1cce09ba7bcc072c2a94e780&"
+                                alt="Portrait de Cécilia Chefgros, psychologue familiale à Saint-Nazaire et Carquefou"
+                                class="w-full h-full object-cover object-top"
+                                onerror="this.classList.add('hidden'); document.getElementById('portrait-fallback').classList.remove('hidden');"
+                            >
+                            <!-- Visuel de secours élégant si le lien externe expire -->
+                            <div id="portrait-fallback" class="hidden w-full h-full bg-painterly-coral flex flex-col items-center justify-center p-6 text-center">
+                                <svg class="w-28 h-28 mb-4" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                    <circle cx="60" cy="60" r="56" fill="#FFFFFF" fill-opacity="0.85"/>
+                                    <path d="M24 58C20 42 36 28 60 26C84 28 100 42 96 58C92 70 78 74 60 74C42 74 28 70 24 58Z" fill="#4E7D54"/>
+                                    <path d="M48 94C52 86 54 76 55 62L65 62C66 76 68 86 72 94" fill="#D95D39"/>
+                                    <circle cx="38" cy="48" r="7" fill="#52A4B5"/>
+                                    <circle cx="60" cy="38" r="7" fill="#E7C15A"/>
+                                    <circle cx="82" cy="48" r="7" fill="#DF6E7E"/>
+                                    <circle cx="48" cy="60" r="6" fill="#DF6E7E"/>
+                                    <circle cx="72" cy="60" r="6" fill="#E7C15A"/>
+                                </svg>
+                                <p class="font-serif text-xl font-semibold text-ink">Cécilia Chefgros</p>
+                                <p class="text-sm text-sage-800 mt-1">Psychologue familiale</p>
+                            </div>
+                        </div>
+                        <div class="relative -mt-6 mx-4 bg-white rounded-2xl p-3.5 shadow-lg border border-terracotta-500/15 text-center">
+                            <p class="font-serif font-semibold text-ink text-sm">Cécilia Chefgros</p>
+                            <p class="text-xs text-sage-700">Psychologue · Scolarité &amp; parentalité</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- 2. PRÉSENTATION                                           -->
+        <!-- ========================================================= -->
+        <section id="presentation" class="py-16 sm:py-20 bg-painterly-coral border-y border-terracotta-500/15">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="bg-white/95 rounded-[2rem] p-8 sm:p-12 shadow-sm border border-white text-center space-y-5">
+                    <p class="text-xs font-semibold uppercase tracking-widest text-terracotta-600">Présentation</p>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ink">
+                        Un accompagnement humain, pour comprendre nos émotions et nos besoins
+                    </h2>
+                    <p class="text-base sm:text-lg text-ink/85 leading-relaxed">
+                        Psychologue familiale accompagnant la scolarité et la parentalité, je vous accueille avec simplicité et bienveillance dans mes cabinets de <strong>Saint-Nazaire</strong> et de <strong>Carquefou</strong>.
+                    </p>
+                    <p class="text-base text-ink/80 leading-relaxed">
+                        Mon objectif est de vous offrir un lieu sûr où chacun — petit ou grand — peut déposer ce qu'il traverse, mettre des mots sur ses émotions et retrouver plus d'apaisement dans ses relations et son quotidien. Depuis plus de quinze ans, mon parcours s'est enrichi d'outils concrets et complémentaires : les Fleurs de Bach®, la Sophrologie, l'Art-thérapie évolutive® et l'EMDR.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- 3. PUBLICS & MOTIFS DE CONSULTATION                       -->
+        <!-- ========================================================= -->
+        <section id="motifs" class="py-16 sm:py-24 bg-painterly-garden">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-2xl mb-12">
+                    <p class="text-xs font-semibold uppercase tracking-widest text-sage-700">Tout public</p>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ink mt-2">Pour qui, et pour quelles situations ?</h2>
+                    <p class="text-ink/80 mt-3 leading-relaxed">
+                        Il n'y a pas de « petit » problème. Dès qu'une situation vous pèse ou vous inquiète, nous pouvons en parler ensemble.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Carte Enfants & Ados -->
+                    <article class="bg-white rounded-3xl p-7 border border-mist/25 border-t-4 border-t-mist shadow-sm flex flex-col">
+                        <div class="w-12 h-12 rounded-2xl bg-mist/15 text-sage-800 flex items-center justify-center mb-5" aria-hidden="true">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-serif text-2xl font-semibold text-ink">Enfants &amp; adolescents</h3>
+                        <ul class="mt-4 space-y-2.5 text-sm text-ink/80 leading-relaxed">
+                            <li class="flex gap-2.5"><span class="text-mist font-bold">•</span> Difficultés ou angoisses scolaires, manque de confiance</li>
+                            <li class="flex gap-2.5"><span class="text-mist font-bold">•</span> Colères intenses, peurs, tristesse ou troubles du sommeil</li>
+                            <li class="flex gap-2.5"><span class="text-mist font-bold">•</span> Relations difficiles à l'école ou dans la fratrie</li>
+                            <li class="flex gap-2.5"><span class="text-mist font-bold">•</span> Changements de vie (déménagement, séparation, deuil)</li>
+                        </ul>
+                    </article>
+
+                    <!-- Carte Parents & Familles -->
+                    <article class="bg-white rounded-3xl p-7 border border-terracotta-500/25 border-t-4 border-t-terracotta-500 shadow-sm flex flex-col">
+                        <div class="w-12 h-12 rounded-2xl bg-terracotta-500/15 text-terracotta-600 flex items-center justify-center mb-5" aria-hidden="true">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-serif text-2xl font-semibold text-ink">Parents &amp; familles</h3>
+                        <ul class="mt-4 space-y-2.5 text-sm text-ink/80 leading-relaxed">
+                            <li class="flex gap-2.5"><span class="text-terracotta-500 font-bold">•</span> Épuisement parental, sentiment de ne plus savoir comment faire</li>
+                            <li class="flex gap-2.5"><span class="text-terracotta-500 font-bold">•</span> Tensions, incompréhensions ou difficultés de communication</li>
+                            <li class="flex gap-2.5"><span class="text-terracotta-500 font-bold">•</span> Accompagnement de la parentalité et du lien parent-enfant</li>
+                            <li class="flex gap-2.5"><span class="text-terracotta-500 font-bold">•</span> Retrouver un climat plus serein à la maison</li>
+                        </ul>
+                    </article>
+
+                    <!-- Carte Adultes -->
+                    <article class="bg-white rounded-3xl p-7 border border-sage-500/25 border-t-4 border-t-sage-500 shadow-sm flex flex-col">
+                        <div class="w-12 h-12 rounded-2xl bg-sage-100 text-sage-800 flex items-center justify-center mb-5" aria-hidden="true">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-serif text-2xl font-semibold text-ink">Adultes</h3>
+                        <ul class="mt-4 space-y-2.5 text-sm text-ink/80 leading-relaxed">
+                            <li class="flex gap-2.5"><span class="text-sage-700 font-bold">•</span> Stress, anxiété, surcharge mentale ou fatigue émotionnelle</li>
+                            <li class="flex gap-2.5"><span class="text-sage-700 font-bold">•</span> Événement difficile ou souvenir marquant (accompagnement EMDR)</li>
+                            <li class="flex gap-2.5"><span class="text-sage-700 font-bold">•</span> Estime de soi, périodes de doute ou de transition de vie</li>
+                            <li class="flex gap-2.5"><span class="text-sage-700 font-bold">•</span> Besoin d'un temps pour soi, d'écoute et de clarté</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- 4. APPROCHES (EMDR + 3 approches)                         -->
+        <!-- ========================================================= -->
+        <section id="approches" class="py-16 sm:py-24 bg-painterly-bloom border-y border-ochre/30">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-2xl mb-12">
+                    <p class="text-xs font-semibold uppercase tracking-widest text-terracotta-600">Mes approches</p>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ink mt-2">Des outils complémentaires, adaptés à chacun</h2>
+                    <p class="text-ink/80 mt-3 leading-relaxed">
+                        En plus de l'écoute psychologique, nous pouvons utiliser différentes approches douces et concrètes selon ce qui vous convient le mieux.
+                    </p>
+                </div>
+
+                <!-- Mise en avant EMDR (sobre, sans badge Nouveauté) -->
+                <article class="bg-painterly-warm border border-terracotta-500/30 rounded-3xl p-7 sm:p-10 mb-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center shadow-sm">
+                    <div class="lg:col-span-8 space-y-3">
+                        <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-ink">
+                            EMDR : dépasser les souvenirs qui pèsent encore
+                        </h3>
+                        <p class="text-ink/85 leading-relaxed">
+                            L'EMDR est une approche reconnue pour aider le cerveau à « digérer » un événement difficile, une peur persistante ou un choc émotionnel resté bloqué. Sans avoir à tout revivre dans la douleur, elle permet d'apaiser progressivement la charge émotionnelle et de retrouver de la sérénité.
+                        </p>
+                    </div>
+                    <div class="lg:col-span-4 flex lg:justify-end">
+                        <a href="tel:+33770052626" class="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-6 py-3.5 rounded-full bg-terracotta-500 text-white font-semibold hover:bg-terracotta-600 transition shadow-sm">
+                            Me poser vos questions
+                        </a>
+                    </div>
+                </article>
+
+                <!-- 3 approches -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <article class="bg-white rounded-3xl p-7 border border-mist/30 border-t-4 border-t-mist shadow-sm">
+                        <div class="w-11 h-11 rounded-2xl bg-mist/15 text-sage-800 flex items-center justify-center font-serif font-semibold text-lg mb-4" aria-hidden="true">01</div>
+                        <h3 class="font-serif text-xl font-semibold text-ink">Fleurs de Bach®</h3>
+                        <p class="text-sm text-ink/80 mt-2.5 leading-relaxed">
+                            Des élixirs floraux naturels pour soutenir en douceur les émotions du quotidien : peurs, découragement, colères, hypersensibilité ou changements de vie.
+                        </p>
+                    </article>
+
+                    <article class="bg-white rounded-3xl p-7 border border-sage-500/30 border-t-4 border-t-sage-500 shadow-sm">
+                        <div class="w-11 h-11 rounded-2xl bg-sage-100 text-sage-800 flex items-center justify-center font-serif font-semibold text-lg mb-4" aria-hidden="true">02</div>
+                        <h3 class="font-serif text-xl font-semibold text-ink">Sophrologie</h3>
+                        <p class="text-sm text-ink/80 mt-2.5 leading-relaxed">
+                            Des exercices simples de respiration et de détente du corps pour relâcher la pression, calmer les pensées envahissantes et mieux dormir.
+                        </p>
+                    </article>
+
+                    <article class="bg-white rounded-3xl p-7 border border-blush/35 border-t-4 border-t-blush shadow-sm">
+                        <div class="w-11 h-11 rounded-2xl bg-blush/15 text-terracotta-600 flex items-center justify-center font-serif font-semibold text-lg mb-4" aria-hidden="true">03</div>
+                        <h3 class="font-serif text-xl font-semibold text-ink">Art-thérapie évolutive®</h3>
+                        <p class="text-sm text-ink/80 mt-2.5 leading-relaxed">
+                            Passer par la couleur, le dessin ou la création libre pour exprimer ce qui est difficile à dire avec des mots, en douceur et sans jugement.
+                        </p>
+                    </article>
+                </div>
+
+                <!-- Séparateur fleuri inspiré de la couverture -->
+                <div class="mt-12 flex justify-center" aria-hidden="true">
+                    <svg class="w-48 h-8" viewBox="0 0 200 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M10 16H70M130 16H190" stroke="#4E7D54" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+                        <circle cx="84" cy="16" r="5" fill="#52A4B5"/>
+                        <circle cx="100" cy="16" r="6" fill="#E7C15A"/>
+                        <circle cx="116" cy="16" r="5" fill="#DF6E7E"/>
+                        <circle cx="100" cy="16" r="2.2" fill="#FFF9F4"/>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- 5. DÉROULEMENT D'UNE SÉANCE                               -->
+        <!-- ========================================================= -->
+        <section id="deroulement" class="py-16 sm:py-24 bg-painterly-garden">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-2xl mb-12">
+                    <p class="text-xs font-semibold uppercase tracking-widest text-sage-700">En pratique</p>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ink mt-2">Comment se déroule une séance ?</h2>
+                    <p class="text-ink/80 mt-3 leading-relaxed">
+                        Chaque rencontre dure <strong>1 heure</strong> et avance à votre rythme, dans un cadre confidentiel et bienveillant.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-white rounded-3xl p-7 border border-terracotta-500/20 shadow-sm">
+                        <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-terracotta-500 text-white font-bold text-sm mb-4">1</span>
+                        <h3 class="font-serif text-xl font-semibold text-ink">Un premier échange simple</h3>
+                        <p class="text-sm text-ink/80 mt-2 leading-relaxed">
+                            Vous m'appelez ou m'écrivez pour m'expliquer brièvement votre demande et choisir le cabinet qui vous convient (Saint-Nazaire ou Carquefou).
+                        </p>
+                    </div>
+                    <div class="bg-white rounded-3xl p-7 border border-sage-500/25 shadow-sm">
+                        <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-sage-700 text-white font-bold text-sm mb-4">2</span>
+                        <h3 class="font-serif text-xl font-semibold text-ink">Un temps d'écoute sur mesure</h3>
+                        <p class="text-sm text-ink/80 mt-2 leading-relaxed">
+                            Lors de la séance d'1 h, nous faisons le point sur ce que vous vivez et nous choisissons ensemble les outils les plus aidants (échange, EMDR, sophrologie, Fleurs de Bach® ou art-thérapie).
+                        </p>
+                    </div>
+                    <div class="bg-white rounded-3xl p-7 border border-mist/30 shadow-sm">
+                        <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-mist text-white font-bold text-sm mb-4">3</span>
+                        <h3 class="font-serif text-xl font-semibold text-ink">Des repères pour la suite</h3>
+                        <p class="text-sm text-ink/80 mt-2 leading-relaxed">
+                            En fin de rencontre, vous repartez avec des clés concrètes pour le quotidien. Le suivi reste toujours libre et adapté à vos besoins.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- 6. TARIFS & MON SOUTIEN PSY                               -->
+        <!-- ========================================================= -->
+        <section id="tarifs" class="py-16 sm:py-24 bg-painterly-coral border-y border-terracotta-500/15">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="bg-white rounded-[2rem] p-8 sm:p-12 shadow-md border border-terracotta-500/20 text-center space-y-6">
+                    <p class="text-xs font-semibold uppercase tracking-widest text-terracotta-600">Tarifs &amp; prise en charge</p>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ink">Un tarif clair et accessible</h2>
+
+                    <div class="inline-flex flex-col items-center justify-center bg-painterly-warm border border-terracotta-500/25 rounded-3xl px-10 py-7 my-2">
+                        <span class="text-sm font-semibold text-sage-800 uppercase tracking-wide">Consultation d'1 heure</span>
+                        <span class="font-serif text-5xl sm:text-6xl font-bold text-ink mt-1">50 €</span>
+                        <span class="mt-3 inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-sage-700 text-white text-xs sm:text-sm font-semibold">
+                            Remboursé via le dispositif Mon soutien psy
+                        </span>
+                    </div>
+
+                    <p class="text-sm sm:text-base text-ink/80 max-w-xl mx-auto leading-relaxed">
+                        Les consultations sont remboursées dans le cadre du dispositif <strong>Mon soutien psy</strong> de l'Assurance Maladie. N'hésitez pas à me contacter par téléphone ou par e-mail si vous avez des questions sur les modalités de remboursement.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row justify-center gap-3 pt-2">
+                        <a href="tel:+33770052626" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-terracotta-500 text-white font-semibold hover:bg-terracotta-600 transition shadow-sm">
+                            Prendre rendez-vous par téléphone
+                        </a>
+                        <a href="mailto:chefgros.cecilia@gmail.com" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full border border-sage-700/30 bg-white text-sage-800 font-semibold hover:bg-sage-100 transition">
+                            Écrire un e-mail
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- 7. LES DEUX CABINETS (avec cartes intégrées)              -->
+        <!-- ========================================================= -->
+        <section id="cabinets" class="py-16 sm:py-24 bg-painterly-soft">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-2xl mb-12">
+                    <p class="text-xs font-semibold uppercase tracking-widest text-sage-700">Lieux de consultation</p>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ink mt-2">Deux cabinets en Loire-Atlantique</h2>
+                    <p class="text-ink/80 mt-3 leading-relaxed">
+                        Choisissez le cabinet le plus proche de chez vous. <em>Les horaires de consultation seront précisés prochainement.</em>
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <!-- Cabinet Saint-Nazaire -->
+                    <article class="bg-white rounded-3xl overflow-hidden border border-terracotta-500/20 shadow-sm flex flex-col">
+                        <div class="p-6 sm:p-7 space-y-2 border-b border-ink/10">
+                            <span class="inline-block px-3 py-1 rounded-full bg-terracotta-500/15 text-terracotta-600 text-xs font-semibold">Cabinet 1</span>
+                            <h3 class="font-serif text-2xl font-semibold text-ink">Saint-Nazaire</h3>
+                            <p class="text-ink/85 text-sm sm:text-base">30 rue Claude Bernard, 44600 Saint-Nazaire</p>
+                            <p class="text-xs text-ink/60 italic">Horaires de consultation : à compléter</p>
+                        </div>
+                        <div class="aspect-[16/10] w-full bg-sage-100">
+                            <iframe
+                                title="Carte du cabinet de Saint-Nazaire, 30 rue Claude Bernard"
+                                src="https://maps.google.com/maps?q=30%20rue%20Claude%20Bernard,%2044600%20Saint-Nazaire&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                                class="w-full h-full border-0"
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                            ></iframe>
+                        </div>
+                        <div class="p-5 flex items-center justify-between gap-3 bg-cream/60">
+                            <a href="https://maps.google.com/?q=30+rue+Claude+Bernard+44600+Saint-Nazaire" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-sage-800 hover:underline">
+                                Ouvrir l'itinéraire →
+                            </a>
+                            <a href="tel:+33770052626" class="px-4 py-2 rounded-full bg-terracotta-500 text-white text-xs sm:text-sm font-semibold hover:bg-terracotta-600 transition">
+                                Appeler
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Cabinet Carquefou -->
+                    <article class="bg-white rounded-3xl overflow-hidden border border-sage-500/25 shadow-sm flex flex-col">
+                        <div class="p-6 sm:p-7 space-y-2 border-b border-ink/10">
+                            <span class="inline-block px-3 py-1 rounded-full bg-sage-100 text-sage-800 text-xs font-semibold">Cabinet 2</span>
+                            <h3 class="font-serif text-2xl font-semibold text-ink">Carquefou</h3>
+                            <p class="text-ink/85 text-sm sm:text-base">Maison médicale de la Madeleine, 6 rue des Arquebusiers, 44470 Carquefou</p>
+                            <p class="text-xs text-ink/60 italic">Horaires de consultation : à compléter</p>
+                        </div>
+                        <div class="aspect-[16/10] w-full bg-sage-100">
+                            <iframe
+                                title="Carte du cabinet de Carquefou, Maison médicale de la Madeleine, 6 rue des Arquebusiers"
+                                src="https://maps.google.com/maps?q=6%20rue%20des%20Arquebusiers,%2044470%20Carquefou&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                                class="w-full h-full border-0"
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                            ></iframe>
+                        </div>
+                        <div class="p-5 flex items-center justify-between gap-3 bg-cream/60">
+                            <a href="https://maps.google.com/?q=6+rue+des+Arquebusiers+44470+Carquefou" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-sage-800 hover:underline">
+                                Ouvrir l'itinéraire →
+                            </a>
+                            <a href="tel:+33770052626" class="px-4 py-2 rounded-full bg-sage-700 text-white text-xs sm:text-sm font-semibold hover:bg-sage-800 transition">
+                                Appeler
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- 8. FAQ (Questions fréquentes)                             -->
+        <!-- ========================================================= -->
+        <section id="faq" class="py-16 sm:py-24 bg-painterly-bloom border-y border-ochre/30">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <p class="text-xs font-semibold uppercase tracking-widest text-terracotta-600">Questions fréquentes</p>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ink mt-2">Tout ce que vous vous demandez</h2>
+                </div>
+
+                <div class="space-y-4">
+                    <details class="group bg-white rounded-2xl border border-ink/10 p-5 sm:p-6 shadow-sm">
+                        <summary class="flex items-center justify-between gap-4 cursor-pointer font-semibold text-ink text-base">
+                            Comment prendre rendez-vous ?
+                            <span class="faq-icon text-sage-700 text-2xl leading-none transition-transform shrink-0" aria-hidden="true">+</span>
+                        </summary>
+                        <p class="mt-3 text-sm text-ink/80 leading-relaxed">
+                            La prise de rendez-vous se fait uniquement par téléphone au <a href="tel:+33770052626" class="font-semibold text-sage-800 underline">07 70 05 26 26</a> ou par e-mail à <a href="mailto:chefgros.cecilia@gmail.com" class="font-semibold text-sage-800 underline">chefgros.cecilia@gmail.com</a>. Précisez si vous souhaitez consulter à Saint-Nazaire ou à Carquefou.
+                        </p>
+                    </details>
+
+                    <details class="group bg-white rounded-2xl border border-ink/10 p-5 sm:p-6 shadow-sm">
+                        <summary class="flex items-center justify-between gap-4 cursor-pointer font-semibold text-ink text-base">
+                            Les séances sont-elles remboursées ?
+                            <span class="faq-icon text-sage-700 text-2xl leading-none transition-transform shrink-0" aria-hidden="true">+</span>
+                        </summary>
+                        <p class="mt-3 text-sm text-ink/80 leading-relaxed">
+                            Oui, la séance d'1 heure est au tarif de <strong>50 €</strong> et est remboursée via le dispositif <strong>Mon soutien psy</strong> de l'Assurance Maladie.
+                        </p>
+                    </details>
+
+                    <details class="group bg-white rounded-2xl border border-ink/10 p-5 sm:p-6 shadow-sm">
+                        <summary class="flex items-center justify-between gap-4 cursor-pointer font-semibold text-ink text-base">
+                            À qui s'adresse l'EMDR ?
+                            <span class="faq-icon text-sage-700 text-2xl leading-none transition-transform shrink-0" aria-hidden="true">+</span>
+                        </summary>
+                        <p class="mt-3 text-sm text-ink/80 leading-relaxed">
+                            L'EMDR peut accompagner les adultes comme les enfants et les adolescents lorsqu'un événement passé ou une peur continue de générer du stress, de l'anxiété ou des réactions difficiles au quotidien.
+                        </p>
+                    </details>
+
+                    <details class="group bg-white rounded-2xl border border-ink/10 p-5 sm:p-6 shadow-sm">
+                        <summary class="flex items-center justify-between gap-4 cursor-pointer font-semibold text-ink text-base">
+                            Faut-il venir seul ou en famille la première fois ?
+                            <span class="faq-icon text-sage-700 text-2xl leading-none transition-transform shrink-0" aria-hidden="true">+</span>
+                        </summary>
+                        <p class="mt-3 text-sm text-ink/80 leading-relaxed">
+                            Tout dépend de votre situation et de l'âge de l'enfant. Nous en discutons simplement lors de notre premier appel afin que vous veniez dans les meilleures conditions.
+                        </p>
+                    </details>
+
+                    <details class="group bg-white rounded-2xl border border-ink/10 p-5 sm:p-6 shadow-sm">
+                        <summary class="flex items-center justify-between gap-4 cursor-pointer font-semibold text-ink text-base">
+                            Dois-je savoir dessiner pour l'art-thérapie évolutive® ?
+                            <span class="faq-icon text-sage-700 text-2xl leading-none transition-transform shrink-0" aria-hidden="true">+</span>
+                        </summary>
+                        <p class="mt-3 text-sm text-ink/80 leading-relaxed">
+                            Pas du tout ! Il n'y a aucune recherche esthétique ni de jugement. Les couleurs et le trait servent uniquement à exprimer vos ressentis en douceur.
+                        </p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- 9. CONTACT DIRECT                                         -->
+        <!-- ========================================================= -->
+        <section id="contact" class="py-16 sm:py-24 bg-painterly-coral">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <div class="bg-white rounded-[2rem] p-8 sm:p-12 shadow-md border border-terracotta-500/20 space-y-6">
+                    <p class="text-xs font-semibold uppercase tracking-widest text-terracotta-600">Contact &amp; rendez-vous</p>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ink">
+                        Prendre rendez-vous par téléphone ou par e-mail
+                    </h2>
+                    <p class="text-ink/80 max-w-xl mx-auto leading-relaxed">
+                        Je ne passe pas par de plateforme de réservation : vous me joignez directement afin que nous échangions simplement avant notre première rencontre.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 max-w-2xl mx-auto">
+                        <a href="tel:+33770052626" class="flex flex-col items-center justify-center p-6 rounded-3xl bg-terracotta-500 text-white hover:bg-terracotta-600 transition shadow-sm">
+                            <span class="text-xs uppercase tracking-wider opacity-90 font-semibold">Téléphone</span>
+                            <span class="text-2xl font-bold mt-1">07 70 05 26 26</span>
+                            <span class="text-xs opacity-90 mt-1">Appel ou SMS</span>
+                        </a>
+                        <a href="mailto:chefgros.cecilia@gmail.com" class="flex flex-col items-center justify-center p-6 rounded-3xl bg-sage-700 text-white hover:bg-sage-800 transition shadow-sm">
+                            <span class="text-xs uppercase tracking-wider opacity-90 font-semibold">E-mail</span>
+                            <span class="text-base sm:text-lg font-bold mt-1 break-all">chefgros.cecilia@gmail.com</span>
+                            <span class="text-xs opacity-90 mt-1">Réponse dès que possible</span>
+                        </a>
+                    </div>
+
+                    <p class="text-xs text-ink/60 pt-2">
+                        Saint-Nazaire (30 rue Claude Bernard) · Carquefou (Maison médicale de la Madeleine, 6 rue des Arquebusiers)
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========================================================= -->
+    <!-- PIED DE PAGE                                              -->
+    <!-- ========================================================= -->
+    <footer class="bg-ink text-cream/90 py-10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6 text-sm">
+            <div class="text-center md:text-left space-y-1">
+                <p class="font-serif text-lg text-white">Cécilia Chefgros — Psychologue</p>
+                <p class="text-cream/70 text-xs">Numéro RPPS / ADELI : à compléter · © 2026 Cécilia Chefgros</p>
+            </div>
+            <div class="flex flex-wrap items-center justify-center gap-4 text-xs sm:text-sm">
+                <button type="button" onclick="openModal('modal-mentions')" class="text-cream/85 hover:text-white underline underline-offset-4">
+                    Mentions légales
+                </button>
+                <button type="button" onclick="openModal('modal-confidentialite')" class="text-cream/85 hover:text-white underline underline-offset-4">
+                    Politique de confidentialité
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========================================================= -->
+    <!-- BARRE FIXE MOBILE « APPELER / ÉCRIRE »                    -->
+    <!-- ========================================================= -->
+    <div class="md:hidden fixed bottom-0 inset-x-0 z-50 bg-white/95 backdrop-blur-md border-t border-terracotta-500/20 px-3 py-2.5 shadow-[0_-4px_20px_rgba(44,34,30,0.08)]">
+        <div class="grid grid-cols-2 gap-2.5">
+            <a href="tel:+33770052626" class="inline-flex items-center justify-center gap-2 py-3 rounded-full bg-terracotta-500 text-white font-semibold text-sm shadow-sm active:bg-terracotta-600">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/>
+                </svg>
+                Appeler
+            </a>
+            <a href="mailto:chefgros.cecilia@gmail.com" class="inline-flex items-center justify-center gap-2 py-3 rounded-full bg-sage-700 text-white font-semibold text-sm shadow-sm active:bg-sage-800">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/>
+                </svg>
+                Écrire
+            </a>
+        </div>
+    </div>
+
+    <!-- ========================================================= -->
+    <!-- MODALES LÉGALES (mentions à compléter)                    -->
+    <!-- ========================================================= -->
+    <div id="modal-mentions" role="dialog" aria-modal="true" aria-labelledby="title-mentions" class="hidden fixed inset-0 z-[60] bg-ink/60 backdrop-blur-sm p-4 items-center justify-center">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl space-y-4 max-h-[85vh] overflow-y-auto">
+            <div class="flex items-start justify-between gap-4">
+                <h2 id="title-mentions" class="font-serif text-2xl font-semibold text-ink">Mentions légales</h2>
+                <button type="button" onclick="closeModal('modal-mentions')" class="p-1.5 rounded-full hover:bg-ink/10 text-ink" aria-label="Fermer">✕</button>
+            </div>
+            <div class="text-sm text-ink/80 space-y-3 leading-relaxed">
+                <p><strong>Éditrice du site :</strong> Cécilia Chefgros — Psychologue</p>
+                <p><strong>Statut juridique :</strong> <em>à compléter</em></p>
+                <p><strong>Numéro SIRET :</strong> <em>à compléter</em></p>
+                <p><strong>Numéro RPPS / ADELI :</strong> <em>à compléter</em></p>
+                <p><strong>Adresses des cabinets :</strong><br>
+                    • 30 rue Claude Bernard, 44600 Saint-Nazaire<br>
+                    • Maison médicale de la Madeleine, 6 rue des Arquebusiers, 44470 Carquefou
+                </p>
+                <p><strong>Contact :</strong> 07 70 05 26 26 · chefgros.cecilia@gmail.com</p>
+                <p><strong>Hébergeur :</strong> <em>à compléter</em></p>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-confidentialite" role="dialog" aria-modal="true" aria-labelledby="title-confidentialite" class="hidden fixed inset-0 z-[60] bg-ink/60 backdrop-blur-sm p-4 items-center justify-center">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl space-y-4 max-h-[85vh] overflow-y-auto">
+            <div class="flex items-start justify-between gap-4">
+                <h2 id="title-confidentialite" class="font-serif text-2xl font-semibold text-ink">Politique de confidentialité</h2>
+                <button type="button" onclick="closeModal('modal-confidentialite')" class="p-1.5 rounded-full hover:bg-ink/10 text-ink" aria-label="Fermer">✕</button>
+            </div>
+            <div class="text-sm text-ink/80 space-y-3 leading-relaxed">
+                <p>Ce site vitrine ne dépose aucun cookie publicitaire et ne collecte aucune donnée personnelle via un formulaire intégré.</p>
+                <p>Lorsque vous prenez contact par téléphone ou par e-mail, les informations que vous transmettez sont utilisées uniquement pour répondre à votre demande et organiser vos rendez-vous, dans le strict respect du secret professionnel et du RGPD.</p>
+                <p>Pour toute question relative à vos données personnelles, vous pouvez écrire à <strong>chefgros.cecilia@gmail.com</strong>.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript léger (menu mobile & modales accessibles) -->
+    <script>
+        (function () {
+            const toggleBtn = document.getElementById('menu-toggle');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            if (toggleBtn && mobileMenu) {
+                toggleBtn.addEventListener('click', function () {
+                    const isHidden = mobileMenu.classList.toggle('hidden');
+                    toggleBtn.setAttribute('aria-expanded', String(!isHidden));
+                });
+
+                mobileLinks.forEach(function (link) {
+                    link.addEventListener('click', function () {
+                        mobileMenu.classList.add('hidden');
+                        toggleBtn.setAttribute('aria-expanded', 'false');
+                    });
+                });
+            }
+
+            window.openModal = function (id) {
+                const modal = document.getElementById(id);
+                if (!modal) return;
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+            };
+
+            window.closeModal = function (id) {
+                const modal = document.getElementById(id);
+                if (!modal) return;
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            };
+
+            // Fermeture des modales au clic sur le fond ou avec Échap
+            document.querySelectorAll('[role="dialog"]').forEach(function (modal) {
+                modal.addEventListener('click', function (e) {
+                    if (e.target === modal) {
+                        window.closeModal(modal.id);
+                    }
+                });
+            });
+
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape') {
+                    document.querySelectorAll('[role="dialog"]').forEach(function (modal) {
+                        window.closeModal(modal.id);
+                    });
+                }
+            });
+        })();
+    </script>
+</body>
+</html>
