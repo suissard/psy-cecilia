@@ -20,6 +20,7 @@ export function PageCabinet({
       titre={`Psychologue à ${c.ville}`}
       chapeau={chapeau}
       objet={`Demande de rendez-vous à ${c.ville}`}
+      lieu={c.ville}
     >
       <h2>Venir au cabinet</h2>
       <InfosCabinet cabinet={c} />

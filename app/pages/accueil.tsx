@@ -33,7 +33,8 @@ export default function Accueil() {
             </p>
             <BoutonsContact />
             <p className="tarif-court">
-              Séance d’1 heure à 50 €. <Link to="/tarifs-mon-soutien-psy/">Voir le remboursement Mon soutien psy</Link>
+              Psychologue conventionnée par la CPAM pour le dispositif Mon soutien psy. Séance d’1 heure à 50 €.{" "}
+              <Link to="/tarifs-mon-soutien-psy/">Voir le remboursement</Link>
             </p>
           </div>
           <div className="arbre">
@@ -57,6 +58,7 @@ export default function Accueil() {
             <div key={c.slug}>
               <h2>{c.ville}</h2>
               <Adresse cabinet={c} />
+              {c.horaires && <p>{c.horaires}</p>}
               <p className="liens">
                 <Link to={c.path}>Voir le cabinet<span className="sr"> de {c.ville}</span></Link>
                 <a href={itineraire(c)} target="_blank" rel="noopener">
@@ -148,7 +150,7 @@ export default function Accueil() {
                 q: "Les séances sont-elles remboursées ?",
                 r: (
                   <p>
-                    La séance coûte 50 €. Dans le cadre de Mon soutien psy, l’Assurance Maladie rembourse 60 % et votre
+                    Oui, je suis conventionnée par la CPAM pour le dispositif Mon soutien psy. La séance coûte 50 € : l’Assurance Maladie rembourse 60 % et votre
                     complémentaire santé 40 %, pour 12 séances par an.{" "}
                     <Link to="/tarifs-mon-soutien-psy/">Vérifier les conditions</Link>
                   </p>

@@ -1,5 +1,5 @@
 import { Bouton } from "./Bouton.tsx";
-import { site } from "../data/site.ts";
+import { lienSms, site } from "../data/site.ts";
 
 export function Telephone() {
   return (
@@ -9,13 +9,14 @@ export function Telephone() {
   );
 }
 
-export function BoutonsContact({ objet }: { objet?: string }) {
+export function BoutonsContact({ objet, lieu }: { objet?: string; lieu?: string }) {
   return (
     <div className="boutons">
       <Bouton plein href={`tel:${site.telephoneLien}`}>
         <Telephone />
         Appeler le {site.telephone}
       </Bouton>
+      <Bouton href={lienSms(lieu)}>Envoyer un SMS</Bouton>
       <Bouton href={`mailto:${site.email}${objet ? `?subject=${encodeURIComponent(objet)}` : ""}`}>
         Écrire un e-mail
       </Bouton>
@@ -23,18 +24,26 @@ export function BoutonsContact({ objet }: { objet?: string }) {
   );
 }
 
-export function AppelContact({ titre = "Prendre rendez-vous", objet }: { titre?: string; objet?: string }) {
+export function AppelContact({
+  titre = "Prendre rendez-vous",
+  objet,
+  lieu,
+}: {
+  titre?: string;
+  objet?: string;
+  lieu?: string;
+}) {
   return (
     <section className="appel" id="contact">
       <div className="cadre">
         <h2>{titre}</h2>
-        <p>Laissez-moi un message ou envoyez-moi un SMS en me précisant :</p>
+        <p>Laissez-moi un message ou envoyez-moi un SMS (il est pré-rempli, vous n’avez qu’à le compléter) en me précisant :</p>
         <ul className="fleurs">
           <li>votre demande ;</li>
           <li>le lieu de consultation (Saint-Nazaire, Carquefou ou par téléphone) ;</li>
           <li>vos disponibilités horaires entre 10 h et 19 h.</li>
         </ul>
-        <BoutonsContact objet={objet} />
+        <BoutonsContact objet={objet} lieu={lieu} />
       </div>
     </section>
   );
@@ -47,9 +56,8 @@ export function BarreMobile() {
         <Telephone />
         Appeler
       </Bouton>
-      <Bouton href={`mailto:${site.email}`}>
-        Écrire
-      </Bouton>
+      <Bouton href={lienSms()}>SMS</Bouton>
+      <Bouton href={`mailto:${site.email}`}>E-mail</Bouton>
     </div>
   );
 }

@@ -1,6 +1,7 @@
-import { type ReactNode } from "react";
+import { useState, type ReactNode } from "react";
 import { Link } from "react-router";
-import { adresse, itineraire, site, type Cabinet } from "../data/site.ts";
+import { adresse, carteGoogle, itineraire, lienSms, site, type Cabinet } from "../data/site.ts";
+import { Bouton } from "./Bouton.tsx";
 import { AppelContact, BoutonsContact } from "./Contact.tsx";
 
 /** Gabarit commun aux pages intérieures. */
@@ -10,6 +11,7 @@ export function PageInterieure({
   chapeau,
   children,
   objet,
+  lieu,
   contact = true,
 }: {
   nom: string;
@@ -17,6 +19,8 @@ export function PageInterieure({
   chapeau?: ReactNode;
   children: ReactNode;
   objet?: string;
+  /** Cabinet déjà indiqué dans le SMS pré-rempli */
+  lieu?: string;
   contact?: boolean;
 }) {
   return (
@@ -28,11 +32,11 @@ export function PageInterieure({
           </nav>
           <h1>{titre}</h1>
           {chapeau && <p className="chapeau">{chapeau}</p>}
-          {contact && <BoutonsContact objet={objet} />}
+          {contact && <BoutonsContact objet={objet} lieu={lieu} />}
         </div>
       </div>
       <div className="cadre texte section">{children}</div>
-      {contact && <AppelContact objet={objet} />}
+      {contact && <AppelContact objet={objet} lieu={lieu} />}
     </>
   );
 }
@@ -64,15 +68,27 @@ export function Adresse({ cabinet: c }: { cabinet: Cabinet }) {
   );
 }
 
-/** Google Maps, chargé seulement quand la carte approche de l'écran. */
+const prendreFocus = (el: HTMLIFrameElement | null) => el?.focus({ preventScroll: true });
+
+/** Google Maps : rien n'est demandé à Google tant que la personne n'active pas la carte. */
 export function Carte({ cabinet: c }: { cabinet: Cabinet }) {
-  const q = encodeURIComponent(`${c.rue}, ${c.codePostal} ${c.ville}`);
+  const [active, setActive] = useState(false);
+  if (!active) {
+    return (
+      <div className="carte carte-inactive">
+        <p>Pour voir le plan et préparer votre itinéraire, activez la carte. Google recevra alors votre adresse IP.</p>
+        <Bouton onClick={() => setActive(true)}>
+          Activer la carte<span className="sr"> du cabinet de {c.ville}</span>
+        </Bouton>
+      </div>
+    );
+  }
   return (
     <iframe
+      ref={prendreFocus}
       className="carte"
       title={`Carte Google : ${adresse(c)}`}
-      src={`https://maps.google.com/maps?q=${q}&hl=fr&z=15&output=embed`}
-      loading="lazy"
+      src={carteGoogle(c)}
       allowFullScreen
     />
   );
@@ -90,7 +106,8 @@ export function InfosCabinet({ cabinet: c }: { cabinet: Cabinet }) {
       </dd>
       <dt>Rendez-vous</dt>
       <dd>
-        Uniquement sur rendez-vous, au <a href={`tel:${site.telephoneLien}`}>{site.telephone}</a> ou par{" "}
+        Uniquement sur rendez-vous, au <a href={`tel:${site.telephoneLien}`}>{site.telephone}</a>, par{" "}
+        <a href={lienSms(c.ville)}>SMS</a> ou par{" "}
         <a href={`mailto:${site.email}`}>e-mail</a>
       </dd>
       {c.horaires && (
@@ -109,6 +126,8 @@ export function InfosCabinet({ cabinet: c }: { cabinet: Cabinet }) {
       <dd>
         50 € la séance d’1 heure, <Link to="/tarifs-mon-soutien-psy/">remboursement selon conditions</Link>
       </dd>
+      <dt>Convention</dt>
+      <dd>Psychologue conventionnée par la CPAM pour le dispositif Mon soutien psy</dd>
     </dl>
   );
 }

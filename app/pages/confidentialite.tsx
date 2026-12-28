@@ -13,15 +13,15 @@ export default function Confidentialite() {
         avec le site.
       </p>
       <p>
-        Seule exception : les cartes des cabinets, fournies par Google Maps. Quand elles s’affichent, Google reçoit votre
-        adresse IP et des informations techniques sur votre navigateur, selon{" "}
+        Les cartes des cabinets viennent de Google Maps et restent désactivées : rien n’est envoyé à Google tant que vous
+        ne cliquez pas sur « Activer la carte » ou sur un lien d’itinéraire. Google reçoit alors votre adresse IP et des informations techniques sur votre navigateur, selon{" "}
         <a href="https://policies.google.com/privacy?hl=fr">ses propres règles</a>.
       </p>
       <h2>Quand vous me contactez</h2>
       <p>
         Les informations transmises par téléphone, SMS ou e-mail servent uniquement à répondre à votre demande et à
-        organiser vos rendez-vous, dans le respect du secret professionnel. Un e-mail n’est pas un canal sécurisé :
-        évitez d’y écrire des détails de santé, nous en parlerons de vive voix.
+        organiser vos rendez-vous, dans le respect du secret professionnel. Les SMS et les e-mails ne sont pas des
+        canaux sécurisés : évitez d’y écrire des détails de santé, nous en parlerons de vive voix.
       </p>
       <h2>Vos droits</h2>
       <p>

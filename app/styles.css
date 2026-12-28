@@ -162,6 +162,9 @@ td { text-align: right; font-weight: 700; font-size: 1.4rem; white-space: nowrap
 .infos dd { margin: 0; }
 .carte { display: block; width: 100%; height: 20rem; border: 0; border-radius: var(--rayon); background: var(--ciel); }
 .sol .carte { height: 13rem; margin-top: 1.25rem; }
+.carte-inactive { display: grid; place-content: center; justify-items: center; gap: 1rem; padding: 1rem; color: var(--encre); text-align: center; }
+.carte-inactive p { max-width: 26rem; font-size: 1rem; }
+.sol .carte-inactive :focus-visible { outline-color: var(--tronc); }
 
 /* Bas de page */
 .appel { background: var(--creme); }
@@ -207,9 +210,10 @@ td { text-align: right; font-weight: 700; font-size: 1.4rem; white-space: nowrap
   .pied-colonnes { grid-template-columns: 1fr 1fr; }
   .pied-colonnes nav { grid-column: 1 / -1; }
   .pied { padding-bottom: 7rem; }
-  .barre-mobile { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; position: fixed; inset: auto 0 0; z-index: 10; background: #fff; border-top: 1px solid var(--trait); padding: 0.6rem 1rem calc(0.6rem + env(safe-area-inset-bottom)); }
+  .barre-mobile { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 0.6rem; position: fixed; inset: auto 0 0; z-index: 10; background: #fff; border-top: 1px solid var(--trait); padding: 0.6rem 1rem calc(0.6rem + env(safe-area-inset-bottom)); }
 }
 @media (max-width: 34rem) {
+  .barre-mobile .bouton { padding-inline: 0.5rem; }
   .recus { gap: 0.5rem 0.6rem; }
   .recus li { grid-template-columns: 1.3rem auto; gap: 0.3rem; font-size: 1.05rem; }
   .recus li::before { width: 1.3rem; height: 1.3rem; }

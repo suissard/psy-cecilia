@@ -9,7 +9,7 @@ export default function Tarifs() {
     <PageInterieure
       nom="Tarifs et remboursement"
       titre="Tarif et remboursement des séances"
-      chapeau="La séance d’1 heure coûte 50 €, à Saint-Nazaire comme à Carquefou ou par téléphone/visio. Avec Mon soutien psy, elle est prise en charge."
+      chapeau="La séance d’1 heure coûte 50 €, à Saint-Nazaire comme à Carquefou ou par téléphone/visio. Je suis conventionnée par la CPAM pour le dispositif Mon soutien psy, qui permet sa prise en charge."
       objet="Question sur le remboursement"
     >
       <h2>Ce qui vous est remboursé</h2>

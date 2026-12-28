@@ -63,8 +63,8 @@ export const cabinets: Cabinet[] = [
     rue: "30 rue Claude Bernard",
     codePostal: "44600",
     geo: { lat: 47.258249, lng: -2.231901 },
-    horaires: null,
-    horairesSchema: null,
+    horaires: "Mardi, jeudi et vendredi: 10 h – 19 h",
+    horairesSchema: ["Tu,Th,Fr 10:00-19:00"],
     acces: null,
     ficheGoogle: null,
     communesProches: ["Pornichet", "La Baule-Escoublac", "Trignac", "Montoir-de-Bretagne", "Saint-André-des-Eaux"],
@@ -78,8 +78,8 @@ export const cabinets: Cabinet[] = [
     rue: "6 avenue de l’Arquebusier",
     codePostal: "44470",
     geo: { lat: 47.277642, lng: -1.48628 },
-    horaires: null,
-    horairesSchema: null,
+    horaires: "Mercredi: 10 h – 19 h",
+    horairesSchema: ["We 10:00-19:00"],
     acces: null,
     ficheGoogle: null,
     communesProches: ["Sainte-Luce-sur-Loire", "Thouaré-sur-Loire", "La Chapelle-sur-Erdre", "Sucé-sur-Erdre", "Nantes"],
@@ -89,5 +89,22 @@ export const cabinets: Cabinet[] = [
 export const adresse = (c: Cabinet) =>
   [c.lieu, c.rue, `${c.codePostal} ${c.ville}`].filter(Boolean).join(", ");
 
+const lieuGoogle = (c: Cabinet) => encodeURIComponent(`${c.rue}, ${c.codePostal} ${c.ville}`);
+
 export const itineraire = (c: Cabinet) =>
-  `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(`${c.rue}, ${c.codePostal} ${c.ville}`)}`;
+  `https://www.google.com/maps/dir/?api=1&destination=${lieuGoogle(c)}`;
+
+export const carteGoogle = (c: Cabinet) =>
+  `https://maps.google.com/maps?q=${lieuGoogle(c)}&hl=fr&z=15&output=embed`;
+
+/** SMS pré-rempli : la personne complète chaque ligne avant d'envoyer. */
+export const lienSms = (lieu?: string) => {
+  const message = [
+    "Bonjour, je souhaite prendre rendez-vous.",
+    "Ma demande : ",
+    lieu ? `Lieu souhaité : ${lieu}` : "Lieu souhaité (Saint-Nazaire, Carquefou ou par téléphone) : ",
+    "Mes disponibilités (entre 10 h et 19 h) : ",
+  ].join("\n");
+  // « ?& » : iPhone et Android n'attendent pas le même séparateur, cette forme convient aux deux.
+  return `sms:${site.telephoneLien}?&body=${encodeURIComponent(message)}`;
+};

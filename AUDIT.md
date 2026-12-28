@@ -8,9 +8,9 @@ Audit du fichier `index.html` d'origine, le 27 décembre 2026. « Fait » : corr
 |---|---|---|
 | **Adresse de Carquefou.** « 6 rue des Arquebusiers » n'existe pas dans la Base Adresse Nationale, qui connaît « 6 avenue de l'Arquebusier ». Des annuaires y placent déjà des thérapeutes. | Patients égarés, et Google relie mal le site, la fiche et les annuaires. | Corrigé et confirmé |
 | **Photo cassée.** Elle pointe vers un lien Discord temporaire, déjà expiré (erreur 404). | Le visage de la praticienne, premier élément de confiance, n'apparaît pas. | Fait : portrait hébergé avec le site |
-| **« Remboursé » sans précision.** L'Assurance Maladie rembourse 60 %, la complémentaire 40 %, pour 12 séances par an, sous conditions, et seulement chez une psychologue conventionnée. | Promesse trompeuse, déception après la séance. | Page dédiée faite. **Convention à confirmer** |
+| **« Remboursé » sans précision.** L'Assurance Maladie rembourse 60 %, la complémentaire 40 %, pour 12 séances par an, sous conditions, et seulement chez une psychologue conventionnée. | Promesse trompeuse, déception après la séance. | Fait : page dédiée, convention confirmée et indiquée |
 | **Mentions légales « à compléter »** (SIRET, statut, hébergeur). | Obligation légale non remplie, visible du public. | **Informations à fournir** |
-| **Aucun horaire.** | Information très recherchée, et utile à Google. | **À fournir** |
+| **Aucun horaire.** | Information très recherchée, et utile à Google. | Fait |
 
 ## Référencement
 
@@ -37,7 +37,7 @@ Conservé, car c'était bon : le ton, l'appel direct sans plateforme, la barre �
 
 ## Confidentialité
 
-- La politique de confidentialité ne mentionnait pas les cartes Google. **Fait** : elle indique que Google reçoit l'adresse IP du visiteur. Test du 27 décembre 2026 dans un navigateur vierge : aucun cookie déposé.
+- La politique de confidentialité ne mentionnait pas les cartes Google. **Fait** : les cartes ne se chargent plus qu'à la demande du visiteur, et la politique l'explique.
 - Les polices venaient des serveurs de Google. **Fait** : hébergées avec le site.
 - L'adresse Gmail reçoit des informations de santé. **Conseillé** : une adresse au nom du domaine, ou une messagerie sécurisée de santé.
 
@@ -53,7 +53,7 @@ Par ordre d'effet attendu. Aucun site ne garantit une position dans Google.
 
 1. **Créer une fiche Google Business Profile par cabinet, en commençant par Saint-Nazaire, le cabinet principal.** C'est elle qui alimente la carte affichée au-dessus des résultats. Catégorie « Psychologue », horaires, photos du lieu, lien vers la page du cabinet correspondant.
 2. **Choisir un domaine**, le renseigner dans `app/data/site.ts`, puis déclarer le site dans Google Search Console et y envoyer `sitemap.xml`.
-3. **Figurer dans l'annuaire Mon soutien psy** de l'Assurance Maladie, si la convention est signée.
+3. **Figurer dans l'annuaire Mon soutien psy** de l'Assurance Maladie : vérifier que la fiche y est à jour.
 4. **Utiliser partout les mêmes nom, adresse et téléphone** : Pages Jaunes, annuaires de santé, maison médicale.
 5. **Obtenir des liens locaux** : site de la maison médicale, mairies, écoles et associations de parents, confrères et médecins.
 6. **Étoffer les pages avec l'expérience réelle de Cécilia** : parcours, formations, accès, photos des cabinets. C'est ce que les concurrents ne peuvent pas copier.

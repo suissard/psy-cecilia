@@ -56,7 +56,7 @@ export const pages: Page[] = [
     nom: "Tarifs et remboursement",
     titre: "Tarif et remboursement Mon soutien psy | Cécilia Chefgros",
     description:
-      "Séance d’1 h à 50 €. Avec Mon soutien psy : 60 % Assurance Maladie, 40 % mutuelle, 12 séances par an, sans ordonnance. Conditions et exemples.",
+      "Psychologue conventionnée CPAM pour Mon soutien psy. Séance à 50 € : 60 % Assurance Maladie, 40 % mutuelle, 12 séances par an, sans ordonnance.",
   },
   {
     path: "/mentions-legales/",
