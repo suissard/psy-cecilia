@@ -39,9 +39,9 @@ export function AppelContact({
         <h2>{titre}</h2>
         <p>Laissez-moi un message ou envoyez-moi un SMS (il est pré-rempli, vous n’avez qu’à le compléter) en me précisant :</p>
         <ul className="fleurs">
-          <li>votre demande ;</li>
-          <li>le lieu de consultation (Saint-Nazaire, Carquefou ou par téléphone) ;</li>
-          <li>vos disponibilités horaires entre 10 h et 19 h.</li>
+          <li>votre demande</li>
+          <li>le lieu de consultation (Saint-Nazaire, Carquefou ou par téléphone)</li>
+          <li>vos disponibilités horaires entre 10 h et 19 h</li>
         </ul>
         <BoutonsContact objet={objet} lieu={lieu} />
       </div>
