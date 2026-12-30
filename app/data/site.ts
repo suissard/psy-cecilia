@@ -24,6 +24,33 @@ export type Cabinet = {
   communesProches: string[];
 };
 
+export type Hebergeur = {
+  nom: string;
+  adresse: string;
+  /** Demandé par la loi : n'indiquer qu'un numéro publié par l'hébergeur lui-même */
+  telephone: string | null;
+  contact: string | null;
+  /** Ce que l'hébergeur enregistre sur les visiteurs, affiché dans la politique de confidentialité */
+  donnees: string;
+  reglesDonnees: string;
+};
+
+/**
+ * Hébergeurs du site. Seul celui choisi dans `site.hebergeur` est affiché.
+ * En cas de déménagement : ajouter le nouveau ici et garder l'ancien, il pourra resservir.
+ */
+export const hebergeurs = {
+  github: {
+    nom: "GitHub, Inc. (service GitHub Pages)",
+    adresse: "88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis",
+    telephone: null,
+    contact: "https://support.github.com",
+    donnees:
+      "Le site est hébergé par GitHub, une entreprise américaine. À chaque visite, GitHub enregistre votre adresse IP pour des raisons de sécurité. Elle peut être traitée aux États-Unis,",
+    reglesDonnees: "https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement",
+  },
+} satisfies Record<string, Hebergeur>;
+
 export const site = {
   /**
    * Adresse du site, sans / final. Les liens et les images en dépendent :
@@ -42,7 +69,7 @@ export const site = {
   statutJuridique: "Entrepreneur individuel (EI), micro-entreprise" as string | null,
   /** Adresse déclarée à l'INSEE, celle du SIRET */
   siege: "30 rue Claude Bernard, 44600 Saint-Nazaire" as string | null,
-  hebergeur: "GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis" as string | null,
+  hebergeur: hebergeurs.github as Hebergeur | null,
   /** Profils officiels (annuaire santé, Doctolib, LinkedIn…) */
   profils: [] as string[],
 };

@@ -29,7 +29,20 @@ export default function MentionsLegales() {
         ))}
       </p>
 
-      {site.hebergeur && (<><h2>Hébergement du site</h2><p>{site.hebergeur}</p></>)}
+      {site.hebergeur && (
+        <>
+          <h2>Hébergement du site</h2>
+          <p>
+            {site.hebergeur.nom}
+            <br />
+            {site.hebergeur.adresse}
+            {site.hebergeur.telephone && <><br />Téléphone : {site.hebergeur.telephone}</>}
+            {site.hebergeur.contact && (
+              <><br />Contact : <a href={site.hebergeur.contact}>{site.hebergeur.contact.replace("https://", "")}</a></>
+            )}
+          </p>
+        </>
+      )}
 
       <h2>Activité et réglementation</h2>
       <p>

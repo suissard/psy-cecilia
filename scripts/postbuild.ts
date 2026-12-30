@@ -31,6 +31,7 @@ const manque = [
   !site.statutJuridique && "statut juridique (mention obligatoire)",
   !site.siege && "adresse du siège (mention obligatoire)",
   !site.hebergeur && "hébergeur (mention obligatoire)",
+  site.hebergeur && !site.hebergeur.telephone && "téléphone de l'hébergeur (mention obligatoire)",
   ...cabinets.flatMap((c) => [
     !c.horaires && `horaires de ${c.ville}`,
     !c.acces && `accès de ${c.ville} (parking, étage, PMR)`,

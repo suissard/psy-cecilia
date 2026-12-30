@@ -12,6 +12,11 @@ export default function Confidentialite() {
         Aucun formulaire, aucune mesure d’audience, aucun cookie publicitaire. Les polices et les images sont hébergées
         avec le site.
       </p>
+      {site.hebergeur && (
+        <p>
+          {site.hebergeur.donnees} selon <a href={site.hebergeur.reglesDonnees}>ses propres règles</a>.
+        </p>
+      )}
       <p>
         Les cartes des cabinets viennent de Google Maps et restent désactivées : rien n’est envoyé à Google tant que vous
         ne cliquez pas sur « Activer la carte » ou sur un lien d’itinéraire. Google reçoit alors votre adresse IP et des informations techniques sur votre navigateur, selon{" "}
