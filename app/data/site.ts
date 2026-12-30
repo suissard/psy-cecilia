@@ -27,9 +27,9 @@ export type Cabinet = {
 export const site = {
   /**
    * Adresse du site, sans / final. Les liens et les images en dépendent :
-   * avec un domaine, ex. "https://www.exemple.fr", il suffit de changer cette ligne.
+   * si le domaine change, il suffit de modifier cette ligne (et Settings > Pages sur GitHub).
    */
-  url: "https://suissard.github.io/psy-cecilia" as string | null,
+  url: "https://cecilia-psy.fr" as string | null,
   nom: "Cécilia Chefgros",
   telephone: "07 70 05 26 26",
   telephoneLien: "+33770052626",
@@ -47,7 +47,7 @@ export const site = {
   profils: [] as string[],
 };
 
-/** Dossier où le site est publié : "/psy-cecilia/" sur GitHub Pages, "/" avec un domaine. */
+/** Dossier où le site est publié : "/" avec un domaine, "/psy-cecilia/" sur suissard.github.io. */
 export const base = site.url ? new URL(site.url).pathname.replace(/\/*$/, "/") : "/";
 
 /** Adresse d'un fichier de public/, ex. fichier("arbre.svg") */
